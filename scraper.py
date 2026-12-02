@@ -543,16 +543,18 @@ def navigate_with_retry(page, url):
             try:
                 page.wait_for_selector("a[href*='/cat/nn/']", timeout=PRODUCT_WAIT_TIMEOUT)
             except PlaywrightTimeoutError:
+                # Страница могла открыться, но карточки не отрисовались.
+                # Это не сетевой таймаут — вызывающий код проверит результат.
                 pass
-            return True
+            return {"ok": True, "error": None}
         except Exception as exc:
-            last_error = exc
-            print(f"  Попытка перехода {attempt}/{NAVIGATION_RETRIES} неудачна: {exc}")
+            last_error = f"{type(exc).__name__}: {exc}"
+            print(f"  Попытка перехода {attempt}/{NAVIGATION_RETRIES} неудачна: {last_error}")
             if attempt < NAVIGATION_RETRIES:
                 time.sleep(1.0 * attempt)
 
     print(f"  ОШИБКА загрузки страницы: {last_error}")
-    return False
+    return {"ok": False, "error": last_error}
 
 
 def collect_category(page, category, collected, stats, errors):
@@ -563,12 +565,14 @@ def collect_category(page, category, collected, stats, errors):
         page_url = build_page_url(category["url"], page_number)
         print(f"\n  Страница {page_number}: {page_url}")
 
-        if not navigate_with_retry(page, page_url):
+        navigation = navigate_with_retry(page, page_url)
+        if not navigation["ok"]:
             errors.append({
                 "category": category["name"],
                 "page": page_number,
                 "url": page_url,
                 "error": "navigation_failed",
+                "details": navigation["error"],
             })
             break
 
@@ -900,7 +904,7 @@ def save_with_history(payload):
         "warning": "Убыль запасов — косвенная оценка. Пополнение между снимками может скрывать продажи. Интервалы с пропусками не распределяются по отдельным дням.",
     }
 
-    payload["parser_version"] = "4.2-adaptive-quality-threshold"
+    payload["parser_version"] = "4.3-network-guard-diagnostics"
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
@@ -981,6 +985,27 @@ def main():
         finally:
             browser.close()
 
+    # Защита от ложного успешного завершения. Если ни одна страница
+    # ЭТМ не загрузилась или не получено ни одной позиции, не трогаем
+    # data.json и историю: это сетевой/парсерный сбой, а не новый каталог.
+    if overall_stats["pages"] == 0 or not collected:
+        with open("errors.json", "w", encoding="utf-8") as f:
+            json.dump(
+                {
+                    "last_updated": datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC"),
+                    "fatal": "Сбор отменен: ни одной успешно обработанной страницы или ни одного SKU.",
+                    "errors": errors,
+                    "category_statistics": category_stats,
+                },
+                f,
+                ensure_ascii=False,
+                indent=2,
+            )
+        raise RuntimeError(
+            "Сбор отменен: получено 0 SKU. Проверьте доступность etm.ru с self-hosted Runner. "
+            "Существующие data.json и history не перезаписаны."
+        )
+
     items = list(collected.values())
     type_stats = {}
     brand_stats = {}
@@ -995,7 +1020,7 @@ def main():
 
     payload = {
         "last_updated": datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC"),
-        "parser_version": "4.2-adaptive-quality-threshold",
+        "parser_version": "4.3-network-guard-diagnostics",
         "elapsed_seconds": round(elapsed, 1),
         "total_items": len(items),
         "statistics": {
