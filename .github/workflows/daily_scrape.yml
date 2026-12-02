@@ -19,6 +19,10 @@ jobs:
           python -m pip install -r requirements.txt
           python -m playwright install chromium
 
+      - name: Проверка доступности ЭТМ перед полным сбором
+        run: |
+          python -c "from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(channel='chrome', headless=True); page=b.new_page(); page.goto('https://www.etm.ru/catalog/751010_kontrollery_i_moduli_svobodnoprogrammiruemye-23_keaz', wait_until='domcontentloaded', timeout=45000); print('ЭТМ доступен:', page.url); b.close(); p.stop()"
+
       - name: Запуск быстрого сбора данных
         run: |
           python scraper.py
