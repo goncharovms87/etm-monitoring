@@ -1,7 +1,7 @@
 {
-  "last_updated": "16.12.2026 05:09 UTC",
+  "last_updated": "16.12.2026 14:13 UTC",
   "parser_version": "4.3-network-guard-diagnostics",
-  "elapsed_seconds": 1195.8,
+  "elapsed_seconds": 1144.8,
   "total_items": 485,
   "statistics": {
     "categories": 25,
@@ -4773,9 +4773,9 @@
       "product_type": "Other module",
       "price": 67837.17,
       "stock_etm": 0,
-      "stock_vendor": 3,
+      "stock_vendor": 5,
       "stock_all": [
-        3
+        5
       ],
       "url": "https://www.etm.ru/cat/nn/9364983",
       "sources": [
@@ -4784,19 +4784,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -2,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 2,
+        "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
+        "vendor_30d": 2,
         "etm_90d": 0,
-        "vendor_90d": 4,
+        "vendor_90d": 2,
         "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_180d": 2
       },
       "sales_history": [
         {
@@ -5212,7 +5212,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 2,
+          "vendor": 0,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -27228,9 +27228,9 @@
       "product_type": "I/O module",
       "price": 23622.44,
       "stock_etm": 0,
-      "stock_vendor": 34,
+      "stock_vendor": 32,
       "stock_all": [
-        34
+        32
       ],
       "url": "https://www.etm.ru/cat/nn/2089964",
       "sources": [
@@ -27238,19 +27238,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -2,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 3,
         "etm_30d": 0,
-        "vendor_30d": 56,
+        "vendor_30d": 58,
         "etm_90d": 7,
-        "vendor_90d": 76,
+        "vendor_90d": 78,
         "etm_180d": 7,
-        "vendor_180d": 76
+        "vendor_180d": 78
       },
       "sales_history": [
         {
@@ -27786,7 +27786,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 2,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -27801,10 +27801,10 @@
       "product_type": "Power supply",
       "price": 16135.62,
       "stock_etm": 1,
-      "stock_vendor": 235,
+      "stock_vendor": 221,
       "stock_all": [
         1,
-        235
+        221
       ],
       "url": "https://www.etm.ru/cat/nn/3309724",
       "sources": [
@@ -27812,19 +27812,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -14,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 14,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 16,
         "etm_30d": 0,
-        "vendor_30d": 10,
+        "vendor_30d": 24,
         "etm_90d": 97,
-        "vendor_90d": 88,
+        "vendor_90d": 102,
         "etm_180d": 97,
-        "vendor_180d": 88
+        "vendor_180d": 102
       },
       "sales_history": [
         {
@@ -28256,7 +28256,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 14,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -30289,9 +30289,9 @@
       "product_type": "I/O module",
       "price": 26608.05,
       "stock_etm": 0,
-      "stock_vendor": 569,
+      "stock_vendor": 645,
       "stock_all": [
-        569
+        645
       ],
       "url": "https://www.etm.ru/cat/nn/1392483",
       "sources": [
@@ -30299,7 +30299,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 76,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -34572,9 +34572,9 @@
       "product_type": "I/O module",
       "price": 98881.26,
       "stock_etm": 0,
-      "stock_vendor": 41,
+      "stock_vendor": 201,
       "stock_all": [
-        41
+        201
       ],
       "url": "https://www.etm.ru/cat/nn/4326396",
       "sources": [
@@ -34582,7 +34582,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 160,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -44327,9 +44327,9 @@
       "product_type": "I/O module",
       "price": 9682.69,
       "stock_etm": 0,
-      "stock_vendor": 61,
+      "stock_vendor": 60,
       "stock_all": [
-        61
+        60
       ],
       "url": "https://www.etm.ru/cat/nn/9630701",
       "sources": [
@@ -44337,19 +44337,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 4,
+        "vendor_7d": 5,
         "etm_30d": 0,
-        "vendor_30d": 5,
+        "vendor_30d": 6,
         "etm_90d": 0,
-        "vendor_90d": 72,
+        "vendor_90d": 73,
         "etm_180d": 0,
-        "vendor_180d": 72
+        "vendor_180d": 73
       },
       "sales_history": [
         {
@@ -44621,7 +44621,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 1,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -45129,9 +45129,9 @@
       "product_type": "Other module",
       "price": 0.0,
       "stock_etm": 0,
-      "stock_vendor": 62,
+      "stock_vendor": 56,
       "stock_all": [
-        62
+        56
       ],
       "url": "https://www.etm.ru/cat/nn/2613056",
       "sources": [
@@ -45139,19 +45139,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -6,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 6,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 6,
         "etm_30d": 0,
-        "vendor_30d": 56,
+        "vendor_30d": 62,
         "etm_90d": 0,
-        "vendor_90d": 66,
+        "vendor_90d": 72,
         "etm_180d": 0,
-        "vendor_180d": 66
+        "vendor_180d": 72
       },
       "sales_history": [
         {
@@ -45575,7 +45575,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 6,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -65825,9 +65825,9 @@
       "product_type": "Communication module",
       "price": 21533.0,
       "stock_etm": 0,
-      "stock_vendor": 20,
+      "stock_vendor": 19,
       "stock_all": [
-        20
+        19
       ],
       "url": "https://www.etm.ru/cat/nn/3822265",
       "sources": [
@@ -65835,19 +65835,19 @@
       ],
       "price_diff": 0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 10,
+        "vendor_30d": 11,
         "etm_90d": 1,
-        "vendor_90d": 30,
+        "vendor_90d": 31,
         "etm_180d": 1,
-        "vendor_180d": 30
+        "vendor_180d": 31
       },
       "sales_history": [
         {
@@ -66247,7 +66247,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 1,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -66262,9 +66262,9 @@
       "product_type": "Communication module",
       "price": 14396.0,
       "stock_etm": 0,
-      "stock_vendor": 18,
+      "stock_vendor": 13,
       "stock_all": [
-        18
+        13
       ],
       "url": "https://www.etm.ru/cat/nn/9317658",
       "sources": [
@@ -66272,19 +66272,19 @@
       ],
       "price_diff": 0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -5,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 5,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 7,
         "etm_30d": 0,
-        "vendor_30d": 2,
+        "vendor_30d": 7,
         "etm_90d": 0,
-        "vendor_90d": 13,
+        "vendor_90d": 18,
         "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_180d": 18
       },
       "sales_history": [
         {
@@ -66660,7 +66660,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 5,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -66675,9 +66675,9 @@
       "product_type": "I/O module",
       "price": 13969.0,
       "stock_etm": 0,
-      "stock_vendor": 1,
+      "stock_vendor": 8,
       "stock_all": [
-        1
+        8
       ],
       "url": "https://www.etm.ru/cat/nn/3375066",
       "sources": [
@@ -66685,7 +66685,7 @@
       ],
       "price_diff": 0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 7,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -77153,15 +77153,17 @@
       "name": "Модуль расширения входов/выходов ПРМ-24.3",
       "product_type": "I/O module",
       "price": 12688.0,
-      "stock_etm": 0,
+      "stock_etm": 1,
       "stock_vendor": 0,
-      "stock_all": [],
+      "stock_all": [
+        1
+      ],
       "url": "https://www.etm.ru/cat/nn/3754887",
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
       "price_diff": 0,
-      "stock_etm_diff": 0,
+      "stock_etm_diff": 1,
       "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
@@ -100261,15 +100263,17 @@
       "product_type": "Communication module",
       "price": 15311.0,
       "stock_etm": 0,
-      "stock_vendor": 0,
-      "stock_all": [],
+      "stock_vendor": 20,
+      "stock_all": [
+        20
+      ],
       "url": "https://www.etm.ru/cat/nn/6597860",
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
       "price_diff": 0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 20,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -102140,17 +102144,15 @@
       "product_type": "Other",
       "price": 6840.0,
       "stock_etm": 0,
-      "stock_vendor": 1,
-      "stock_all": [
-        1
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/7239169",
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
       "price_diff": 0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 1,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -121180,9 +121182,9 @@
       "product_type": "Programmable relay",
       "price": 21488.42,
       "stock_etm": 0,
-      "stock_vendor": 515,
+      "stock_vendor": 517,
       "stock_all": [
-        515
+        517
       ],
       "url": "https://www.etm.ru/cat/nn/3439858",
       "sources": [
@@ -121190,7 +121192,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 2,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -126728,9 +126730,9 @@
       "product_type": "Communication module",
       "price": 24920.84,
       "stock_etm": 0,
-      "stock_vendor": 208,
+      "stock_vendor": 207,
       "stock_all": [
-        208
+        207
       ],
       "url": "https://www.etm.ru/cat/nn/7755628",
       "sources": [
@@ -126738,19 +126740,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 14,
+        "vendor_30d": 15,
         "etm_90d": 0,
-        "vendor_90d": 22,
+        "vendor_90d": 23,
         "etm_180d": 0,
-        "vendor_180d": 22
+        "vendor_180d": 23
       },
       "sales_history": [
         {
@@ -127094,7 +127096,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 1,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -127109,9 +127111,9 @@
       "product_type": "I/O module",
       "price": 15924.34,
       "stock_etm": 0,
-      "stock_vendor": 198,
+      "stock_vendor": 196,
       "stock_all": [
-        198
+        196
       ],
       "url": "https://www.etm.ru/cat/nn/5680851",
       "sources": [
@@ -127119,19 +127121,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -2,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
-        "vendor_7d": 17,
+        "vendor_7d": 19,
         "etm_30d": 0,
-        "vendor_30d": 57,
+        "vendor_30d": 59,
         "etm_90d": 0,
-        "vendor_90d": 140,
+        "vendor_90d": 142,
         "etm_180d": 0,
-        "vendor_180d": 140
+        "vendor_180d": 142
       },
       "sales_history": [
         {
@@ -127515,7 +127517,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 2,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -132691,9 +132693,9 @@
       "product_type": "Programmable relay",
       "price": 21136.27,
       "stock_etm": 0,
-      "stock_vendor": 73,
+      "stock_vendor": 69,
       "stock_all": [
-        73
+        69
       ],
       "url": "https://www.etm.ru/cat/nn/7801086",
       "sources": [
@@ -132701,19 +132703,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -4,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 4,
         "etm_7d": 0,
-        "vendor_7d": 23,
+        "vendor_7d": 27,
         "etm_30d": 1,
-        "vendor_30d": 36,
+        "vendor_30d": 40,
         "etm_90d": 1,
-        "vendor_90d": 101,
+        "vendor_90d": 105,
         "etm_180d": 1,
-        "vendor_180d": 101
+        "vendor_180d": 105
       },
       "sales_history": [
         {
@@ -133201,7 +133203,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 4,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -134671,27 +134673,29 @@
       "product_type": "Programmable relay",
       "price": 26589.11,
       "stock_etm": 0,
-      "stock_vendor": 0,
-      "stock_all": [],
+      "stock_vendor": 46,
+      "stock_all": [
+        46
+      ],
       "url": "https://www.etm.ru/cat/nn/6334894",
       "sources": [
         "ONI: ПЛК-410 и модули"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -46,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 46,
+        "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 46,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 46,
+        "vendor_30d": 0,
         "etm_90d": 0,
-        "vendor_90d": 123,
+        "vendor_90d": 77,
         "etm_180d": 0,
-        "vendor_180d": 123
+        "vendor_180d": 77
       },
       "sales_history": [
         {
@@ -135019,7 +135023,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 46,
+          "vendor": 0,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -135034,9 +135038,9 @@
       "product_type": "I/O module",
       "price": 16163.5,
       "stock_etm": 0,
-      "stock_vendor": 48,
+      "stock_vendor": 44,
       "stock_all": [
-        48
+        44
       ],
       "url": "https://www.etm.ru/cat/nn/617544",
       "sources": [
@@ -135044,19 +135048,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -4,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 4,
         "etm_7d": 0,
-        "vendor_7d": 3,
+        "vendor_7d": 7,
         "etm_30d": 1,
-        "vendor_30d": 40,
+        "vendor_30d": 44,
         "etm_90d": 1,
-        "vendor_90d": 113,
+        "vendor_90d": 117,
         "etm_180d": 1,
-        "vendor_180d": 113
+        "vendor_180d": 117
       },
       "sales_history": [
         {
@@ -135528,7 +135532,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 4,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -150995,9 +150999,9 @@
       "product_type": "Programmable relay",
       "price": 11555.02,
       "stock_etm": 0,
-      "stock_vendor": 108,
+      "stock_vendor": 106,
       "stock_all": [
-        108
+        106
       ],
       "url": "https://www.etm.ru/cat/nn/2146759",
       "sources": [
@@ -151005,19 +151009,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 1,
+      "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 5,
+        "vendor_7d": 6,
         "etm_30d": 0,
-        "vendor_30d": 116,
+        "vendor_30d": 117,
         "etm_90d": 0,
-        "vendor_90d": 417,
+        "vendor_90d": 418,
         "etm_180d": 0,
-        "vendor_180d": 417
+        "vendor_180d": 418
       },
       "sales_history": [
         {
@@ -151553,7 +151557,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 1,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -152139,10 +152143,10 @@
       "product_type": "Other controller",
       "price": 6307.66,
       "stock_etm": 20,
-      "stock_vendor": 59,
+      "stock_vendor": 75,
       "stock_all": [
         20,
-        59
+        75
       ],
       "url": "https://www.etm.ru/cat/nn/225594",
       "sources": [
@@ -152150,19 +152154,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -28,
+      "stock_vendor_diff": -12,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 28,
+        "vendor_1d": 12,
         "etm_7d": 2,
-        "vendor_7d": 74,
+        "vendor_7d": 58,
         "etm_30d": 3,
-        "vendor_30d": 301,
+        "vendor_30d": 285,
         "etm_90d": 49,
-        "vendor_90d": 713,
+        "vendor_90d": 697,
         "etm_180d": 49,
-        "vendor_180d": 713
+        "vendor_180d": 697
       },
       "sales_history": [
         {
@@ -152698,7 +152702,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 28,
+          "vendor": 12,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -152713,17 +152717,15 @@
       "product_type": "Other controller",
       "price": 7175.42,
       "stock_etm": 0,
-      "stock_vendor": 13,
-      "stock_all": [
-        13
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/6621724",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 13,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -153860,10 +153862,10 @@
       "product_type": "I/O module",
       "price": 7445.11,
       "stock_etm": 2,
-      "stock_vendor": 122,
+      "stock_vendor": 227,
       "stock_all": [
         2,
-        122
+        227
       ],
       "url": "https://www.etm.ru/cat/nn/5378313",
       "sources": [
@@ -153871,19 +153873,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -105,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 105,
+        "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 105,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 146,
+        "vendor_30d": 41,
         "etm_90d": 9,
-        "vendor_90d": 288,
+        "vendor_90d": 183,
         "etm_180d": 9,
-        "vendor_180d": 288
+        "vendor_180d": 183
       },
       "sales_history": [
         {
@@ -154331,7 +154333,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 105,
+          "vendor": 0,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -154346,15 +154348,17 @@
       "product_type": "PLC",
       "price": 12589.78,
       "stock_etm": 0,
-      "stock_vendor": 0,
-      "stock_all": [],
+      "stock_vendor": 101,
+      "stock_all": [
+        101
+      ],
       "url": "https://www.etm.ru/cat/nn/973873",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 101,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -155034,9 +155038,9 @@
       "product_type": "Other controller",
       "price": 7582.28,
       "stock_etm": 0,
-      "stock_vendor": 38,
+      "stock_vendor": 29,
       "stock_all": [
-        38
+        29
       ],
       "url": "https://www.etm.ru/cat/nn/185682",
       "sources": [
@@ -155044,19 +155048,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -9,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 9,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 9,
         "etm_30d": 0,
-        "vendor_30d": 3,
+        "vendor_30d": 12,
         "etm_90d": 0,
-        "vendor_90d": 59,
+        "vendor_90d": 68,
         "etm_180d": 0,
-        "vendor_180d": 59
+        "vendor_180d": 68
       },
       "sales_history": [
         {
@@ -155536,7 +155540,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 9,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -155551,9 +155555,9 @@
       "product_type": "Other module",
       "price": 7796.08,
       "stock_etm": 0,
-      "stock_vendor": 333,
+      "stock_vendor": 334,
       "stock_all": [
-        333
+        334
       ],
       "url": "https://www.etm.ru/cat/nn/7654208",
       "sources": [
@@ -155561,7 +155565,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -156124,9 +156128,9 @@
       "product_type": "I/O module",
       "price": 4909.21,
       "stock_etm": 0,
-      "stock_vendor": 172,
+      "stock_vendor": 173,
       "stock_all": [
-        172
+        173
       ],
       "url": "https://www.etm.ru/cat/nn/8219574",
       "sources": [
@@ -156134,7 +156138,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -156697,9 +156701,9 @@
       "product_type": "I/O module",
       "price": 8960.9,
       "stock_etm": 0,
-      "stock_vendor": 169,
+      "stock_vendor": 107,
       "stock_all": [
-        169
+        107
       ],
       "url": "https://www.etm.ru/cat/nn/7991508",
       "sources": [
@@ -156707,19 +156711,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -62,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 62,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 62,
         "etm_30d": 0,
-        "vendor_30d": 7,
+        "vendor_30d": 69,
         "etm_90d": 0,
-        "vendor_90d": 22,
+        "vendor_90d": 84,
         "etm_180d": 0,
-        "vendor_180d": 22
+        "vendor_180d": 84
       },
       "sales_history": [
         {
@@ -157063,7 +157067,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 62,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -157078,9 +157082,9 @@
       "product_type": "I/O module",
       "price": 10131.42,
       "stock_etm": 0,
-      "stock_vendor": 225,
+      "stock_vendor": 118,
       "stock_all": [
-        225
+        118
       ],
       "url": "https://www.etm.ru/cat/nn/1657849",
       "sources": [
@@ -157088,7 +157092,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 107,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -157627,9 +157631,9 @@
       "product_type": "I/O module",
       "price": 10436.92,
       "stock_etm": 0,
-      "stock_vendor": 103,
+      "stock_vendor": 104,
       "stock_all": [
-        103
+        104
       ],
       "url": "https://www.etm.ru/cat/nn/7081895",
       "sources": [
@@ -157637,7 +157641,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -158144,9 +158148,9 @@
       "product_type": "I/O module",
       "price": 17587.72,
       "stock_etm": 0,
-      "stock_vendor": 79,
+      "stock_vendor": 14,
       "stock_all": [
-        79
+        14
       ],
       "url": "https://www.etm.ru/cat/nn/8406176",
       "sources": [
@@ -158154,19 +158158,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -65,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 65,
         "etm_7d": 0,
-        "vendor_7d": 6,
+        "vendor_7d": 71,
         "etm_30d": 0,
-        "vendor_30d": 27,
+        "vendor_30d": 92,
         "etm_90d": 0,
-        "vendor_90d": 32,
+        "vendor_90d": 97,
         "etm_180d": 0,
-        "vendor_180d": 32
+        "vendor_180d": 97
       },
       "sales_history": [
         {
@@ -158534,7 +158538,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 65,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -158549,9 +158553,9 @@
       "product_type": "PLC",
       "price": 16228.31,
       "stock_etm": 0,
-      "stock_vendor": 73,
+      "stock_vendor": 75,
       "stock_all": [
-        73
+        75
       ],
       "url": "https://www.etm.ru/cat/nn/1222229",
       "sources": [
@@ -158559,7 +158563,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": 2,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -159271,29 +159275,27 @@
       "product_type": "I/O module",
       "price": 7477.31,
       "stock_etm": 0,
-      "stock_vendor": 51,
-      "stock_all": [
-        51
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/5930124",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -51,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 51,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 51,
         "etm_30d": 0,
-        "vendor_30d": 21,
+        "vendor_30d": 72,
         "etm_90d": 0,
-        "vendor_90d": 67,
+        "vendor_90d": 118,
         "etm_180d": 0,
-        "vendor_180d": 67
+        "vendor_180d": 118
       },
       "sales_history": [
         {
@@ -159613,7 +159615,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 51,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -160137,9 +160139,9 @@
       "product_type": "I/O module",
       "price": 5656.97,
       "stock_etm": 0,
-      "stock_vendor": 19,
+      "stock_vendor": 20,
       "stock_all": [
-        19
+        20
       ],
       "url": "https://www.etm.ru/cat/nn/2660285",
       "sources": [
@@ -160147,19 +160149,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -1,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 1,
+        "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
+        "vendor_30d": 1,
         "etm_90d": 0,
-        "vendor_90d": 4,
+        "vendor_90d": 3,
         "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_180d": 3
       },
       "sales_history": [
         {
@@ -160431,7 +160433,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 1,
+          "vendor": 0,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -163777,29 +163779,27 @@
       "product_type": "I/O module",
       "price": 14066.97,
       "stock_etm": 0,
-      "stock_vendor": 66,
-      "stock_all": [
-        66
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/4913862",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -66,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 66,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 66,
         "etm_30d": 0,
-        "vendor_30d": 0,
+        "vendor_30d": 66,
         "etm_90d": 1,
-        "vendor_90d": 0,
+        "vendor_90d": 66,
         "etm_180d": 1,
-        "vendor_180d": 0
+        "vendor_180d": 66
       },
       "sales_history": [
         {
@@ -164303,7 +164303,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 66,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -170260,17 +170260,15 @@
       "product_type": "I/O module",
       "price": 9305.7,
       "stock_etm": 0,
-      "stock_vendor": 1,
-      "stock_all": [
-        1
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/6886245",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 1,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -171134,17 +171132,15 @@
       "product_type": "I/O module",
       "price": 10603.94,
       "stock_etm": 0,
-      "stock_vendor": 22,
-      "stock_all": [
-        22
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/6190401",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 22,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -171635,17 +171631,15 @@
       "product_type": "PLC",
       "price": 17159.89,
       "stock_etm": 0,
-      "stock_vendor": 36,
-      "stock_all": [
-        36
-      ],
+      "stock_vendor": 0,
+      "stock_all": [],
       "url": "https://www.etm.ru/cat/nn/5834224",
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 36,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -192797,9 +192791,9 @@
       "product_type": "I/O module",
       "price": 6968.96,
       "stock_etm": 0,
-      "stock_vendor": 39,
+      "stock_vendor": 36,
       "stock_all": [
-        39
+        36
       ],
       "url": "https://www.etm.ru/cat/nn/7731223",
       "sources": [
@@ -192807,19 +192801,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
+      "stock_vendor_diff": -3,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 3,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 4,
         "etm_30d": 0,
-        "vendor_30d": 4,
+        "vendor_30d": 7,
         "etm_90d": 1,
-        "vendor_90d": 10,
+        "vendor_90d": 13,
         "etm_180d": 1,
-        "vendor_180d": 10
+        "vendor_180d": 13
       },
       "sales_history": [
         {
@@ -193339,7 +193333,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 0,
+          "vendor": 3,
           "method": "stock_depletion_estimate"
         }
       ]
@@ -200605,9 +200599,9 @@
       "product_type": "Other module",
       "price": 26745.04,
       "stock_etm": 0,
-      "stock_vendor": 32,
+      "stock_vendor": 33,
       "stock_all": [
-        32
+        33
       ],
       "url": "https://www.etm.ru/cat/nn/382885",
       "sources": [
@@ -200615,19 +200609,19 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": -1,
+      "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 1,
+        "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
+        "vendor_30d": 1,
         "etm_90d": 0,
-        "vendor_90d": 15,
+        "vendor_90d": 14,
         "etm_180d": 0,
-        "vendor_180d": 15
+        "vendor_180d": 14
       },
       "sales_history": [
         {
@@ -201163,7 +201157,7 @@
           "end_date": "2026-12-16",
           "interval_days": 1,
           "etm": 0,
-          "vendor": 1,
+          "vendor": 0,
           "method": "stock_depletion_estimate"
         }
       ]
