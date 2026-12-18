@@ -154,6 +154,102 @@
       padding: 0.25em 0.55em;
       border-radius: 4px;
     }
+
+    /* Стили вкладки «Новости конкурентов» */
+    .news-cat-tile {
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: #fff;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      height: 100%;
+    }
+    .news-cat-tile:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    .news-cat-tile.active {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    }
+    .news-cat-tile .news-cat-count {
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .news-cat-tile .news-cat-label {
+      font-size: 0.78rem;
+      color: #475569;
+      font-weight: 600;
+    }
+    .news-card {
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .news-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.07);
+    }
+    .news-title {
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.35;
+      display: block;
+    }
+    .news-title:hover {
+      color: #2563eb;
+      text-decoration: underline;
+    }
+    .news-summary {
+      font-size: 0.84rem;
+      color: #475569;
+      line-height: 1.45;
+      margin: 0.45rem 0 0.6rem;
+    }
+    .news-brand-badge {
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.72rem;
+      padding: 0.3em 0.6em;
+      border-radius: 5px;
+      letter-spacing: 0.01em;
+    }
+    .news-kind-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.2em 0.45em;
+      border-radius: 4px;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #e2e8f0;
+    }
+    .news-date {
+      font-size: 0.78rem;
+      color: #64748b;
+      white-space: nowrap;
+    }
+    .news-source-link {
+      font-size: 0.76rem;
+      color: #64748b;
+      text-decoration: none;
+    }
+    .news-source-link:hover { color: #2563eb; text-decoration: underline; }
+    .news-pagination .btn { min-width: 36px; }
+    .news-quick-btn.active { background-color: #2563eb; color: #fff; border-color: #2563eb; }
+    #news-search { padding-left: 30px; }
+    .news-search-wrap { position: relative; }
+    .news-search-wrap .bi-search {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #94a3b8;
+      font-size: 0.85rem;
+    }
   </style>
 </head>
 <body class="py-4">
@@ -211,6 +307,9 @@
         </button>
         <button type="button" class="btn btn-outline-primary btn-sm btn-mode-toggle" id="btn-view-bubble">
           <i class="bi bi-circle-square"></i> Позиционирование (Bubble Chart)
+        </button>
+        <button type="button" class="btn btn-outline-primary btn-sm btn-mode-toggle" id="btn-view-news">
+          <i class="bi bi-newspaper"></i> Новости конкурентов
         </button>
       </div>
     </div>
@@ -640,6 +739,104 @@
       </div>
     </div>
 
+    <!-- Вкладка 6: НОВОСТИ КОНКУРЕНТОВ -->
+    <div id="news-analytics-section" class="d-none mb-4">
+      <div class="row g-3 mb-3" id="news-kpi-row">
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card kpi-card border-0 shadow-sm bg-white h-100">
+            <div class="card-body">
+              <div class="text-muted small text-uppercase fw-semibold mb-1">Материалов в выборке</div>
+              <div class="h3 fw-bold text-dark mb-0" id="news-kpi-total">0</div>
+              <small class="text-muted" id="news-kpi-total-sub">Загрузка…</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card kpi-card border-0 shadow-sm bg-white h-100">
+            <div class="card-body">
+              <div class="text-muted small text-uppercase fw-semibold mb-1">Производителей</div>
+              <div class="h3 fw-bold text-primary mb-0" id="news-kpi-brands">0</div>
+              <small class="text-muted" id="news-kpi-brands-sub">В выборке</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card kpi-card border-0 shadow-sm bg-white h-100">
+            <div class="card-body">
+              <div class="text-muted small text-uppercase fw-semibold mb-1">Категорий</div>
+              <div class="h3 fw-bold text-success mb-0" id="news-kpi-cats">0</div>
+              <small class="text-muted" id="news-kpi-cats-sub">Блоков новостей</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+          <div class="card kpi-card border-0 shadow-sm bg-white h-100">
+            <div class="card-body">
+              <div class="text-muted small text-uppercase fw-semibold mb-1">Последняя публикация</div>
+              <div class="h3 fw-bold text-dark mb-0" id="news-kpi-latest" style="font-size: 1.35rem;">—</div>
+              <small class="text-muted" id="news-kpi-latest-sub">—</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card border-0 shadow-sm bg-white mb-3" id="news-filters-card">
+        <div class="card-body py-2 px-3">
+          <div class="row g-2 align-items-end">
+            <div class="col-12 col-md-3">
+              <label class="form-label text-muted small mb-1 fw-bold">Производитель:</label>
+              <select id="news-filter-brand" class="form-select form-select-sm">
+                <option value="">Все производители</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-3">
+              <label class="form-label text-muted small mb-1 fw-bold">Блок (категория):</label>
+              <select id="news-filter-category" class="form-select form-select-sm">
+                <option value="">Все категории</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-2">
+              <label class="form-label text-muted small mb-1 fw-bold">Дата с:</label>
+              <input type="date" id="news-date-from" class="form-control form-control-sm">
+            </div>
+            <div class="col-6 col-md-2">
+              <label class="form-label text-muted small mb-1 fw-bold">Дата по:</label>
+              <input type="date" id="news-date-to" class="form-control form-control-sm">
+            </div>
+            <div class="col-12 col-md-2">
+              <label class="form-label text-muted small mb-1 fw-bold">Поиск:</label>
+              <div class="news-search-wrap">
+                <i class="bi bi-search"></i>
+                <input type="text" id="news-search" class="form-control form-control-sm" placeholder="Заголовок, описание…">
+              </div>
+            </div>
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-2 mt-2">
+            <span class="small text-muted fw-semibold">Быстрый выбор:</span>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 news-quick-btn" data-news-range="all">Весь период</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 news-quick-btn" data-news-range="month">30 дней</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0 news-quick-btn" data-news-range="week">7 дней</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm py-0" id="btn-news-reset">Сбросить фильтры</button>
+            <span class="small text-muted ms-auto" id="news-result-count">—</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-2 mb-3" id="news-category-cards"></div>
+
+      <div class="row g-3" id="news-list">
+        <div class="col-12 text-muted small py-3">Загрузка новостей…</div>
+      </div>
+
+      <div id="news-pagination" class="news-pagination d-flex flex-wrap justify-content-center align-items-center gap-2 my-3"></div>
+
+      <div class="card border-0 shadow-sm bg-white">
+        <div class="card-body py-2 px-3 small text-muted" id="news-sources-note">
+          Источники: официальные сайты производителей.
+        </div>
+      </div>
+    </div>
+
     <!-- Таблицы каталога и уходимости Grid.js -->
     <div class="card border-0 shadow-sm bg-white" id="grid-wrapper-card">
       <div class="card-body p-3">
@@ -769,6 +966,345 @@
     let selectedAbcCell = null;
     let globalPayload = {};
     const historicalCache = {};
+
+    // ==========================================
+    // НОВОСТИ КОНКУРЕНТОВ
+    // ==========================================
+    const NEWS_PAGE_SIZE = 12;
+    const NEWS_BRAND_COLORS = {
+      "КЭАЗ": "#0284c7",
+      "ОВЕН": "#16a34a",
+      "EKF": "#dc2626",
+      "ONI": "#1e3a8a",
+      "DKC": "#db2777",
+      "Systeme Electric": "#0d9488",
+      "Segnetics": "#6366f1",
+      "Rievtech": "#d97706",
+      "Тракт-Автоматика": "#0f766e"
+    };
+    const NEWS_CATEGORY_FALLBACK = {
+      "products": "#2563eb",
+      "company": "#7c3aed",
+      "production": "#0891b2",
+      "partnerships": "#16a34a",
+      "events": "#d97706",
+      "people": "#db2777",
+      "market": "#475569",
+      "other": "#94a3b8"
+    };
+    let newsPayload = null;
+    let newsLoaded = false;
+    let newsFiltered = [];
+    let newsPage = 1;
+    let newsSearchTimer = null;
+
+    function escHtml(value) {
+      return String(value == null ? '' : value).replace(/[&<>"']/g, ch => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+
+    function newsDateRu(iso) {
+      if (!iso) return '—';
+      const parts = String(iso).split('-');
+      if (parts.length !== 3) return iso;
+      return `${parts[2]}.${parts[1]}.${parts[0]}`;
+    }
+
+    function newsCategoryColor(key) {
+      if (newsPayload && Array.isArray(newsPayload.categories)) {
+        const found = newsPayload.categories.find(c => c.key === key);
+        if (found && found.color) return found.color;
+      }
+      return NEWS_CATEGORY_FALLBACK[key] || "#94a3b8";
+    }
+
+    function newsBrandColor(brand) {
+      return NEWS_BRAND_COLORS[brand] || "#475569";
+    }
+
+    function getNewsRangeDates() {
+      const items = (newsPayload && newsPayload.items) || [];
+      if (!items.length) return { min: '', max: '' };
+      let min = items[0].date, max = items[0].date;
+      items.forEach(it => {
+        if (it.date && it.date < min) min = it.date;
+        if (it.date && it.date > max) max = it.date;
+      });
+      return { min, max };
+    }
+
+    function initNews(payload) {
+      newsPayload = payload;
+      newsLoaded = true;
+      const items = payload.items || [];
+      const { min, max } = getNewsRangeDates();
+
+      const brandCounts = {};
+      const catCounts = {};
+      items.forEach(it => {
+        brandCounts[it.brand] = (brandCounts[it.brand] || 0) + 1;
+        catCounts[it.category] = (catCounts[it.category] || 0) + 1;
+      });
+
+      const brandSelect = document.getElementById('news-filter-brand');
+      brandSelect.innerHTML = '<option value="">Все производители</option>';
+      Object.entries(brandCounts)
+        .sort((a, b) => b[1] - a[1])
+        .forEach(([brand, count]) => {
+          const opt = document.createElement('option');
+          opt.value = brand;
+          opt.textContent = `${brand} (${count})`;
+          brandSelect.appendChild(opt);
+        });
+
+      const categorySelect = document.getElementById('news-filter-category');
+      categorySelect.innerHTML = '<option value="">Все категории</option>';
+      const categories = Array.isArray(payload.categories)
+        ? payload.categories
+        : Object.keys(catCounts).map(k => ({ key: k, label: k }));
+      categories.forEach(cat => {
+        if (!catCounts[cat.key]) return;
+        const opt = document.createElement('option');
+        opt.value = cat.key;
+        opt.textContent = `${cat.label} (${catCounts[cat.key]})`;
+        categorySelect.appendChild(opt);
+      });
+
+      const fromEl = document.getElementById('news-date-from');
+      const toEl = document.getElementById('news-date-to');
+      fromEl.min = min; fromEl.max = max; fromEl.value = min;
+      toEl.min = min; toEl.max = max; toEl.value = max;
+
+      const render = () => { newsPage = 1; renderNews(); };
+      brandSelect.addEventListener('change', render);
+      categorySelect.addEventListener('change', render);
+      fromEl.addEventListener('change', render);
+      toEl.addEventListener('change', render);
+      document.getElementById('news-search').addEventListener('input', () => {
+        clearTimeout(newsSearchTimer);
+        newsSearchTimer = setTimeout(render, 220);
+      });
+
+      document.getElementById('btn-news-reset').addEventListener('click', () => {
+        brandSelect.value = '';
+        categorySelect.value = '';
+        document.getElementById('news-search').value = '';
+        fromEl.value = min;
+        toEl.value = max;
+        newsPage = 1;
+        renderNews();
+      });
+
+      document.querySelectorAll('[data-news-range]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const range = btn.getAttribute('data-news-range');
+          const toDate = new Date(max + 'T00:00:00Z');
+          let fromIso = min;
+          if (range === 'month') {
+            const d = new Date(toDate.getTime() - 29 * 86400000);
+            fromIso = d.toISOString().slice(0, 10);
+          } else if (range === 'week') {
+            const d = new Date(toDate.getTime() - 6 * 86400000);
+            fromIso = d.toISOString().slice(0, 10);
+          }
+          fromEl.value = fromIso < min ? min : fromIso;
+          toEl.value = max;
+          newsPage = 1;
+          renderNews();
+        });
+      });
+
+      document.getElementById('news-category-cards').addEventListener('click', (e) => {
+        const tile = e.target.closest('[data-news-cat]');
+        if (!tile) return;
+        const val = tile.getAttribute('data-news-cat');
+        const sel = document.getElementById('news-filter-category');
+        sel.value = (sel.value === val) ? '' : val;
+        newsPage = 1;
+        renderNews();
+      });
+
+      document.getElementById('news-pagination').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-news-page]');
+        if (!btn) return;
+        const p = parseInt(btn.getAttribute('data-news-page'), 10);
+        if (!isNaN(p) && p >= 1) { newsPage = p; renderNews(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+
+      renderNews();
+    }
+
+    function newsPassesBaseFilters(it, f, includeCategory) {
+      if (f.brand && it.brand !== f.brand) return false;
+      if (includeCategory && f.category && it.category !== f.category) return false;
+      if (f.from && it.date < f.from) return false;
+      if (f.to && it.date > f.to) return false;
+      if (f.q) {
+        const hay = ((it.title || '') + ' ' + (it.summary || '') + ' ' + (it.brand || '') + ' ' + (it.category_label || '')).toLowerCase();
+        if (!hay.includes(f.q.toLowerCase())) return false;
+      }
+      return true;
+    }
+
+    function renderNews() {
+      const listEl = document.getElementById('news-list');
+      const pagEl = document.getElementById('news-pagination');
+      if (!newsLoaded || !newsPayload) {
+        listEl.innerHTML = '<div class="col-12 text-muted small py-3">Загрузка новостей…</div>';
+        return;
+      }
+      const items = newsPayload.items || [];
+      const f = {
+        brand: document.getElementById('news-filter-brand').value,
+        category: document.getElementById('news-filter-category').value,
+        from: document.getElementById('news-date-from').value,
+        to: document.getElementById('news-date-to').value,
+        q: document.getElementById('news-search').value.trim()
+      };
+      if (f.from && f.to && f.from > f.to) {
+        const t = f.from; f.from = f.to; f.to = t;
+        document.getElementById('news-date-from').value = f.from;
+        document.getElementById('news-date-to').value = f.to;
+      }
+
+      const baseItems = items.filter(it => newsPassesBaseFilters(it, f, false));
+      const filtered = baseItems.filter(it => !f.category || it.category === f.category);
+      filtered.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      newsFiltered = filtered;
+
+      // активные быстрые кнопки
+      const { min, max } = getNewsRangeDates();
+      document.querySelectorAll('[data-news-range]').forEach(btn => {
+        const range = btn.getAttribute('data-news-range');
+        const toDate = new Date(max + 'T00:00:00Z');
+        let fromIso = min;
+        if (range === 'month') fromIso = new Date(toDate.getTime() - 29 * 86400000).toISOString().slice(0, 10);
+        if (range === 'week') fromIso = new Date(toDate.getTime() - 6 * 86400000).toISOString().slice(0, 10);
+        if (fromIso < min) fromIso = min;
+        btn.classList.toggle('active', f.from === fromIso && f.to === max);
+      });
+
+      // KPI
+      const brands = new Set(filtered.map(i => i.brand));
+      const cats = new Set(filtered.map(i => i.category));
+      const latest = filtered.length ? filtered[0].date : null;
+      document.getElementById('news-kpi-total').textContent = filtered.length.toLocaleString('ru-RU');
+      const yearsLabel = (newsPayload.years || []).join(', ');
+      document.getElementById('news-kpi-total-sub').textContent = `Всего в базе: ${items.length}${yearsLabel ? ' • ' + yearsLabel : ''}`;
+      document.getElementById('news-kpi-brands').textContent = brands.size;
+      document.getElementById('news-kpi-brands-sub').textContent = f.brand || 'Все производители';
+      document.getElementById('news-kpi-cats').textContent = cats.size;
+      document.getElementById('news-kpi-cats-sub').textContent = f.category
+        ? (items.find(i => i.category === f.category)?.category_label || f.category)
+        : 'Блоков новостей';
+      document.getElementById('news-kpi-latest').textContent = latest ? newsDateRu(latest) : '—';
+      document.getElementById('news-kpi-latest-sub').textContent = latest ? 'Самая свежая публикация' : 'Нет данных за период';
+      document.getElementById('news-result-count').textContent =
+        `Найдено: ${filtered.length} из ${items.length} • стр. ${Math.min(newsPage, Math.max(1, Math.ceil(filtered.length / NEWS_PAGE_SIZE)))} из ${Math.max(1, Math.ceil(filtered.length / NEWS_PAGE_SIZE))}`;
+
+      // плитки категорий (счётчики с учётом бренда/дат/поиска, но без фильтра категории)
+      const catCounts = {};
+      baseItems.forEach(it => { catCounts[it.category] = (catCounts[it.category] || 0) + 1; });
+      const categories = Array.isArray(newsPayload.categories) ? newsPayload.categories : [];
+      const tilesHtml = categories.filter(c => catCounts[c.key] > 0).map(cat => {
+        const color = cat.color || NEWS_CATEGORY_FALLBACK[cat.key] || '#94a3b8';
+        const active = f.category === cat.key ? ' active' : '';
+        return `<div class="col-6 col-md-4 col-xl-3">
+          <div class="news-cat-tile${active}" data-news-cat="${escHtml(cat.key)}">
+            <div class="d-flex justify-content-between align-items-start gap-2">
+              <div>
+                <div class="news-cat-count" style="color:${escHtml(color)}">${catCounts[cat.key] || 0}</div>
+                <div class="news-cat-label">${escHtml(cat.label)}</div>
+              </div>
+              <i class="bi bi-collection" style="color:${escHtml(color)}; opacity:.75;"></i>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+      document.getElementById('news-category-cards').innerHTML = tilesHtml;
+
+      // карточки новостей
+      const totalPages = Math.max(1, Math.ceil(filtered.length / NEWS_PAGE_SIZE));
+      if (newsPage > totalPages) newsPage = totalPages;
+      const pageItems = filtered.slice((newsPage - 1) * NEWS_PAGE_SIZE, newsPage * NEWS_PAGE_SIZE);
+
+      if (!pageItems.length) {
+        listEl.innerHTML = `<div class="col-12"><div class="alert alert-light border text-muted mb-0">
+          <i class="bi bi-inbox me-1"></i> По выбранным фильтрам новостей нет.
+        </div></div>`;
+      } else {
+        listEl.innerHTML = pageItems.map(it => {
+          const brandColor = newsBrandColor(it.brand);
+          const catColor = newsCategoryColor(it.category);
+          const summary = it.summary ? escHtml(it.summary) : '';
+          const tags = (it.tags || []).filter(Boolean).map(t => String(t).replace(/^#/, '')).filter(Boolean);
+          const tagsHtml = tags.length
+            ? `<div class="d-flex flex-wrap gap-1 mt-2">${tags.slice(0, 4).map(t => `<span class="badge bg-light text-secondary border fw-normal">#${escHtml(t)}</span>`).join('')}</div>`
+            : '';
+          return `<div class="col-12 col-lg-6">
+            <div class="card news-card h-100 bg-white">
+              <div class="card-body d-flex flex-column p-3">
+                <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                  <span class="news-brand-badge" style="background:${escHtml(brandColor)}">${escHtml(it.brand)}</span>
+                  <span class="news-date"><i class="bi bi-calendar3 me-1"></i>${newsDateRu(it.date)}</span>
+                </div>
+                <div class="d-flex flex-wrap align-items-center gap-1 mb-2">
+                  <span class="badge fw-semibold" style="background:${escHtml(catColor)}22; color:${escHtml(catColor)}; border:1px solid ${escHtml(catColor)}55">${escHtml(it.category_label || it.category)}</span>
+                  ${it.kind === 'article' ? '<span class="news-kind-badge">Статья</span>' : ''}
+                </div>
+                <a class="news-title" href="${escHtml(it.url)}" target="_blank" rel="noopener">${escHtml(it.title)}</a>
+                ${summary ? `<p class="news-summary">${summary}</p>` : '<div class="mb-2"></div>'}
+                ${tagsHtml}
+                <div class="mt-auto pt-2 d-flex justify-content-between align-items-center">
+                  <a class="news-source-link" href="${escHtml(it.url)}" target="_blank" rel="noopener">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>${escHtml(it.source_name || it.source || 'Источник')}
+                  </a>
+                  <span class="text-muted" style="font-size:.72rem;">${escHtml(it.source || '')}</span>
+                </div>
+              </div>
+            </div>
+          </div>`;
+        }).join('');
+      }
+
+      // пагинация
+      if (totalPages <= 1) {
+        pagEl.innerHTML = '';
+      } else {
+        const pages = [];
+        const add = p => pages.push(p);
+        add(1);
+        for (let p = Math.max(2, newsPage - 2); p <= Math.min(totalPages - 1, newsPage + 2); p++) add(p);
+        if (totalPages > 1) add(totalPages);
+        const uniq = Array.from(new Set(pages)).sort((a, b) => a - b);
+        let html = `<button class="btn btn-outline-secondary btn-sm" data-news-page="${newsPage - 1}" ${newsPage <= 1 ? 'disabled' : ''}><i class="bi bi-chevron-left"></i></button>`;
+        let prev = 0;
+        uniq.forEach(p => {
+          if (prev && p - prev > 1) html += '<span class="text-muted small px-1">…</span>';
+          html += `<button class="btn btn-sm ${p === newsPage ? 'btn-primary' : 'btn-outline-secondary'}" data-news-page="${p}">${p}</button>`;
+          prev = p;
+        });
+        html += `<button class="btn btn-outline-secondary btn-sm" data-news-page="${newsPage + 1}" ${newsPage >= totalPages ? 'disabled' : ''}><i class="bi bi-chevron-right"></i></button>`;
+        pagEl.innerHTML = html;
+      }
+
+      // источники и метаданные
+      const sources = Array.isArray(newsPayload.sources) ? newsPayload.sources : [];
+      const sourceList = sources.map(s => {
+        const bad = s.status === 'error';
+        const mark = bad ? '<span class="text-danger">ошибка</span>' : `<span class="text-success">${s.items || 0}</span>`;
+        return `${escHtml(s.brand)} (${mark})`;
+      }).join(' • ');
+      document.getElementById('news-sources-note').innerHTML =
+        `<i class="bi bi-info-circle me-1"></i><strong>Данные:</strong> обновлено ${escHtml(newsPayload.last_updated || '—')} • период сбора: ${escHtml(newsPayload.last_run_since || '—')} — ${escHtml(newsPayload.last_run_until || '—')} • всего материалов: ${items.length}.<br>` +
+        `<strong>Источники:</strong> ${sourceList}.<br>` +
+        `<span class="text-muted">Только официальные сайты производителей. Автообновление: по понедельникам в 09:00 МСК (последние 7 дней).</span>`;
+    }
+
+    function csvCell(v) {
+      return `"${String(v == null ? '' : v).replace(/"/g, '""')}"`;
+    }
 
     const TYPE_NAMES = {
       "PLC": "ПЛК",
@@ -1985,6 +2521,9 @@
       document.getElementById('btn-view-cross').className = mode === 'cross' ? "btn btn-primary btn-sm btn-mode-toggle" : "btn btn-outline-primary btn-sm btn-mode-toggle";
       document.getElementById('btn-view-abc').className = mode === 'abc' ? "btn btn-primary btn-sm btn-mode-toggle" : "btn btn-outline-primary btn-sm btn-mode-toggle";
       document.getElementById('btn-view-bubble').className = mode === 'bubble' ? "btn btn-primary btn-sm btn-mode-toggle" : "btn btn-outline-primary btn-sm btn-mode-toggle";
+      document.getElementById('btn-view-news').className = mode === 'news' ? "btn btn-primary btn-sm btn-mode-toggle" : "btn btn-outline-primary btn-sm btn-mode-toggle";
+
+      const isNews = mode === 'news';
 
       // Скрываем все разделы
       document.getElementById('catalog-analytics-section').classList.add('d-none');
@@ -1992,9 +2531,15 @@
       document.getElementById('cross-analytics-section').classList.add('d-none');
       document.getElementById('abc-analytics-section').classList.add('d-none');
       document.getElementById('bubble-analytics-section').classList.add('d-none');
+      document.getElementById('news-analytics-section').classList.add('d-none');
       document.getElementById('grid-wrapper-card').classList.add('d-none');
       document.getElementById('grid-container-catalog').classList.add('d-none');
       document.getElementById('grid-container-sales').classList.add('d-none');
+
+      // В режиме новостей скрываем каталожные KPI и фильтры
+      document.getElementById('kpi-section').classList.toggle('d-none', isNews);
+      document.getElementById('sales-quality-note').classList.toggle('d-none', isNews);
+      document.getElementById('filters-main-card').classList.toggle('d-none', isNews);
 
       document.querySelectorAll('.filter-catalog-only').forEach(el => el.classList.toggle('d-none', mode === 'cross' || mode === 'abc' || mode === 'bubble'));
       document.querySelectorAll('.filter-cross-only').forEach(el => el.classList.toggle('d-none', mode !== 'cross'));
@@ -2015,9 +2560,15 @@
         document.getElementById('abc-analytics-section').classList.remove('d-none');
       } else if (mode === 'bubble') {
         document.getElementById('bubble-analytics-section').classList.remove('d-none');
+      } else if (isNews) {
+        document.getElementById('news-analytics-section').classList.remove('d-none');
       }
 
-      applyFilters();
+      if (isNews) {
+        renderNews();
+      } else {
+        applyFilters();
+      }
     }
 
     document.getElementById('btn-view-catalog').addEventListener('click', () => setViewMode('catalog'));
@@ -2025,6 +2576,27 @@
     document.getElementById('btn-view-cross').addEventListener('click', () => setViewMode('cross'));
     document.getElementById('btn-view-abc').addEventListener('click', () => setViewMode('abc'));
     document.getElementById('btn-view-bubble').addEventListener('click', () => setViewMode('bubble'));
+    document.getElementById('btn-view-news').addEventListener('click', () => setViewMode('news'));
+
+    // Загрузка новостей конкурентов (независимо от каталога)
+    fetch('news.json?t=' + new Date().getTime())
+      .then(res => {
+        if (!res.ok) throw new Error("Файл news.json не найден. Статус HTTP: " + res.status);
+        return res.json();
+      })
+      .then(payload => initNews(payload))
+      .catch(err => {
+        console.error("News load error:", err);
+        newsLoaded = false;
+        const listEl = document.getElementById('news-list');
+        if (listEl) {
+          listEl.innerHTML = `<div class="col-12"><div class="alert alert-warning mb-0">
+            <h6 class="fw-bold"><i class="bi bi-exclamation-triangle"></i> Новости не загружены</h6>
+            <div>${escHtml(err.message)}</div>
+            <small class="text-muted">Запустите news_scraper.py, чтобы сформировать news.json.</small>
+          </div></div>`;
+        }
+      });
 
     // Загрузка данных
     fetch('data.json?t=' + new Date().getTime())
@@ -2132,6 +2704,31 @@
       });
 
     document.getElementById('btn-export-csv').addEventListener('click', () => {
+      if (currentMode === 'news') {
+        if (!newsFiltered.length) {
+          alert("Нет новостей для экспорта!");
+          return;
+        }
+        const headers = ["Дата", "Производитель", "Категория", "Тип", "Заголовок", "Описание", "Теги", "Источник", "Ссылка"];
+        const rows = newsFiltered.map(it => [
+          it.date,
+          it.brand,
+          it.category_label || it.category,
+          it.kind === 'article' ? 'Статья' : 'Новость',
+          it.title,
+          it.summary || '',
+          (it.tags || []).join(', '),
+          it.source || '',
+          it.url
+        ].map(csvCell));
+        const csvContent = "\uFEFF" + [headers.map(csvCell).join(";"), ...rows.map(r => r.join(";"))].join("\n");
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = `etm_news_${new Date().toISOString().slice(0, 10)}.csv`;
+        link.click();
+        return;
+      }
       if (!displayedItems.length) {
         alert("Нет данных для экспорта!");
         return;
