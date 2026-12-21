@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наличие фото на сайте ЭТМ — проверка</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+    }
+    .wrap { max-width: 1280px; margin: 0 auto; }
+    h1 { font-size: 22px; margin: 0 0 6px; }
+    .sub { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .cards { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 16px;
+      min-width: 130px;
+    }
+    .card .label { color: var(--muted); font-size: 11px; text-transform: uppercase; font-weight: 700; letter-spacing: .3px; }
+    .card .value { font-size: 22px; font-weight: 800; margin-top: 2px; }
+    .value.yes { color: #15803d; }
+    .value.no { color: #b91c1c; }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+      background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 12px; margin-bottom: 12px;
+    }
+    .toolbar input {
+      flex: 1 1 260px; min-width: 220px; padding: 8px 10px;
+      border: 1px solid var(--border); border-radius: 7px; font-size: 14px;
+    }
+    .filter-btn {
+      padding: 7px 12px; border: 1px solid var(--border); background: #fff; color: #334155;
+      border-radius: 7px; cursor: pointer; font-weight: 600; font-size: 13px;
+    }
+    .filter-btn.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .table-wrap {
+      background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+      overflow: auto; max-height: 78vh;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 900px; }
+    thead th {
+      position: sticky; top: 0; z-index: 2;
+      background: #f1f5f9; color: #475569; font-size: 12px; text-transform: uppercase;
+      text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    tbody td { padding: 9px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+    tbody tr:hover { background: #f8fafc; }
+    td.num { width: 48px; color: var(--muted); text-align: right; }
+    td.code { width: 110px; white-space: nowrap; font-family: ui-monospace, Consolas, monospace; }
+    td.code a { color: #1d4ed8; text-decoration: none; }
+    td.code a:hover { text-decoration: underline; }
+    td.article { width: 130px; white-space: nowrap; font-family: ui-monospace, Consolas, monospace; color: #334155; }
+    td.name { line-height: 1.35; }
+    td.photo-cell { width: 120px; white-space: nowrap; }
+    .badge {
+      display: inline-block; min-width: 42px; text-align: center; padding: 4px 10px;
+      border-radius: 6px; font-weight: 800; font-size: 12px; text-decoration: none;
+    }
+    .badge-yes { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
+    .badge-no { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
+    .badge-unknown { background: #f1f5f9; color: #64748b; border: 1px solid #cbd5e1; }
+    .footnote { color: var(--muted); font-size: 12px; margin-top: 10px; line-height: 1.5; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Проверка наличия фото на сайте ЭТМ</h1>
+    <div class="sub">Источник: карточки товаров на etm.ru &bull; Сформировано: 21.12.2026 17:11 МСК</div>
+
+    <div class="cards">
+      <div class="card"><div class="label">Всего позиций</div><div class="value">1</div></div>
+      <div class="card"><div class="label">Фото есть (Да)</div><div class="value yes">1</div></div>
+      <div class="card"><div class="label">Фото нет (Нет)</div><div class="value no">0</div></div>
+      <div class="card"><div class="label">Не найдено / ошибки</div><div class="value">0</div></div>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Поиск по коду, артикулу или наименованию...">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="yes">Только «Да»</button>
+      <button class="filter-btn" data-filter="no">Только «Нет»</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Код товара</th>
+            <th>Артикул</th>
+            <th>Наименование</th>
+            <th>Фото на сайте ЭТМ</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr data-photo="yes" data-search="85714 419357 дверь секционная 250х600 мм optibox m"><td class="num">1</td><td class="code"><a href="https://www.etm.ru/cat/nn/85714" target="_blank" rel="noopener">85714</a></td><td class="article">419357</td><td class="name">Дверь секционная 250х600 мм OptiBox M</td><td class="photo-cell"><a class="badge badge-yes" href="https://cdn.etm.ru/ipro/23/small_419357sekcionnaya-dver-snaruji.png" target="_blank" rel="noopener" title="Открыть фото на сайте ЭТМ">Да</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footnote">
+      «Да» — в карточке товара на сайте ЭТМ отображается фотография товара (ссылка «Да» открывает изображение).
+      «Нет» — установлена заглушка «нет изображения». «—» — карточка не найдена или не удалось проверить (наведите курсор для подробностей).
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var search = document.getElementById('search');
+      var buttons = document.querySelectorAll('.filter-btn');
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#tbody tr'));
+      var currentFilter = 'all';
+
+      function apply() {
+        var q = (search.value || '').trim().toLowerCase();
+        rows.forEach(function(row) {
+          var matchesSearch = !q || (row.getAttribute('data-search') || '').indexOf(q) !== -1;
+          var matchesFilter = currentFilter === 'all' || row.getAttribute('data-photo') === currentFilter;
+          row.classList.toggle('hidden', !(matchesSearch && matchesFilter));
+        });
+      }
+
+      buttons.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          currentFilter = btn.getAttribute('data-filter');
+          buttons.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          apply();
+        });
+      });
+      search.addEventListener('input', apply);
+    })();
+  </script>
+</body>
+</html>
