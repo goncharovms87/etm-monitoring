@@ -287,13 +287,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 26,
-        "etm_180d": 0,
-        "vendor_180d": 26
+        "vendor_30d": 16
       },
       "sales_history": [
         {
@@ -886,11 +882,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -939,11 +931,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -1320,11 +1308,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -1406,11 +1390,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -1883,11 +1863,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -2480,11 +2456,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -3077,11 +3049,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -3672,11 +3640,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -4267,13 +4231,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 12,
-        "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_30d": 4
       },
       "sales_history": [
         {
@@ -4864,11 +4824,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -5405,11 +5361,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -6002,11 +5954,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 12,
-        "etm_180d": 0,
-        "vendor_180d": 12
+        "vendor_30d": 11
       },
       "sales_history": [
         {
@@ -6573,11 +6521,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -6954,11 +6898,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 11,
-        "etm_90d": 0,
-        "vendor_90d": 85,
-        "etm_180d": 0,
-        "vendor_180d": 85
+        "vendor_30d": 19
       },
       "sales_history": [
         {
@@ -7552,11 +7492,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -8029,11 +7965,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -8255,11 +8187,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -8737,11 +8665,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -9219,11 +9143,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -9701,11 +9621,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -10183,11 +10099,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -10665,11 +10577,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -11147,11 +11055,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -11629,11 +11533,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -12111,11 +12011,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -12593,11 +12489,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -12843,11 +12735,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -13325,11 +13213,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -13584,14 +13468,10 @@
       "sales": {
         "etm_1d": 0,
         "vendor_1d": 0,
-        "etm_7d": 0,
+        "etm_7d": 1,
         "vendor_7d": 0,
         "etm_30d": 2,
-        "vendor_30d": 0,
-        "etm_90d": 3,
-        "vendor_90d": 3,
-        "etm_180d": 3,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -14062,11 +13942,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -14539,11 +14415,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 11
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -15016,11 +14888,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -15493,11 +15361,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -15970,11 +15834,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -16445,13 +16305,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 44,
-        "etm_90d": 0,
-        "vendor_90d": 44,
-        "etm_180d": 0,
-        "vendor_180d": 45
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -17044,11 +16900,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -17625,11 +17477,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 39,
-        "etm_90d": 0,
-        "vendor_90d": 39,
-        "etm_180d": 0,
-        "vendor_180d": 39
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -18222,11 +18070,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 35,
-        "etm_90d": 0,
-        "vendor_90d": 39,
-        "etm_180d": 0,
-        "vendor_180d": 39
+        "vendor_30d": 5
       },
       "sales_history": [
         {
@@ -18819,11 +18663,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 48,
-        "etm_90d": 0,
-        "vendor_90d": 61,
-        "etm_180d": 0,
-        "vendor_180d": 61
+        "vendor_30d": 15
       },
       "sales_history": [
         {
@@ -19416,11 +19256,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -19997,11 +19833,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 14,
-        "etm_90d": 0,
-        "vendor_90d": 21,
-        "etm_180d": 0,
-        "vendor_180d": 21
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -20594,11 +20426,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 8,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -21191,11 +21019,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -21356,11 +21180,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -21953,11 +21773,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 5,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -22550,11 +22366,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -23145,11 +22957,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -23740,11 +23548,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -24335,11 +24139,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -24933,11 +24733,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 6,
-        "vendor_90d": 147,
-        "etm_180d": 6,
-        "vendor_180d": 147
+        "vendor_30d": 36
       },
       "sales_history": [
         {
@@ -25473,13 +25269,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 4,
-        "vendor_90d": 16,
-        "etm_180d": 4,
-        "vendor_180d": 16
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -25985,11 +25777,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 4,
-        "vendor_90d": 4,
-        "etm_180d": 4,
-        "vendor_180d": 4
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -26582,11 +26370,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 3,
-        "vendor_90d": 116,
-        "etm_180d": 3,
-        "vendor_180d": 116
+        "vendor_30d": 58
       },
       "sales_history": [
         {
@@ -27180,11 +26964,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 10,
-        "etm_90d": 3,
-        "vendor_90d": 78,
-        "etm_180d": 3,
-        "vendor_180d": 78
+        "vendor_30d": 10
       },
       "sales_history": [
         {
@@ -27776,13 +27556,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 3,
         "etm_30d": 0,
-        "vendor_30d": 56,
-        "etm_90d": 7,
-        "vendor_90d": 78,
-        "etm_180d": 7,
-        "vendor_180d": 78
+        "vendor_30d": 50
       },
       "sales_history": [
         {
@@ -28373,15 +28149,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 191,
         "etm_7d": 0,
-        "vendor_7d": 205,
+        "vendor_7d": 207,
         "etm_30d": 0,
-        "vendor_30d": 214,
-        "etm_90d": 62,
-        "vendor_90d": 287,
-        "etm_180d": 97,
-        "vendor_180d": 293
+        "vendor_30d": 223
       },
       "sales_history": [
         {
@@ -28870,11 +28642,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 25,
-        "etm_90d": 3,
-        "vendor_90d": 30,
-        "etm_180d": 3,
-        "vendor_180d": 30
+        "vendor_30d": 25
       },
       "sales_history": [
         {
@@ -29346,13 +29114,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 12,
+        "vendor_7d": 14,
         "etm_30d": 0,
-        "vendor_30d": 34,
-        "etm_90d": 8,
-        "vendor_90d": 132,
-        "etm_180d": 8,
-        "vendor_180d": 132
+        "vendor_30d": 54
       },
       "sales_history": [
         {
@@ -29792,13 +29556,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 10,
-        "etm_90d": 90,
-        "vendor_90d": 240,
-        "etm_180d": 90,
-        "vendor_180d": 240
+        "vendor_30d": 40
       },
       "sales_history": [
         {
@@ -30392,11 +30152,7 @@
         "etm_7d": 0,
         "vendor_7d": 3,
         "etm_30d": 0,
-        "vendor_30d": 7,
-        "etm_90d": 92,
-        "vendor_90d": 256,
-        "etm_180d": 92,
-        "vendor_180d": 256
+        "vendor_30d": 8
       },
       "sales_history": [
         {
@@ -30986,15 +30742,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 29,
-        "etm_90d": 102,
-        "vendor_90d": 235,
-        "etm_180d": 102,
-        "vendor_180d": 235
+        "vendor_30d": 69
       },
       "sales_history": [
         {
@@ -31588,11 +31340,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 8,
-        "vendor_90d": 134,
-        "etm_180d": 8,
-        "vendor_180d": 134
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -32185,11 +31933,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 6,
-        "vendor_90d": 0,
-        "etm_180d": 6,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -32783,11 +32527,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 4,
-        "vendor_90d": 92,
-        "etm_180d": 4,
-        "vendor_180d": 92
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -33364,11 +33104,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -33921,11 +33657,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 10,
-        "etm_180d": 0,
-        "vendor_180d": 10
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -34166,11 +33898,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 279,
-        "etm_180d": 0,
-        "vendor_180d": 279
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -34295,15 +34023,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 14,
-        "etm_90d": 0,
-        "vendor_90d": 295,
-        "etm_180d": 0,
-        "vendor_180d": 295
+        "vendor_30d": 15
       },
       "sales_history": [
         {
@@ -34728,11 +34452,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 285,
-        "etm_180d": 0,
-        "vendor_180d": 285
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -35325,11 +35045,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -35922,11 +35638,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 7,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -36367,11 +36079,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 232,
-        "etm_180d": 0,
-        "vendor_180d": 232
+        "vendor_30d": 13
       },
       "sales_history": [
         {
@@ -36964,11 +36672,7 @@
         "etm_7d": 0,
         "vendor_7d": 4,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 240,
-        "etm_180d": 0,
-        "vendor_180d": 240
+        "vendor_30d": 13
       },
       "sales_history": [
         {
@@ -37561,11 +37265,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 1,
-        "vendor_90d": 1,
-        "etm_180d": 1,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -37846,11 +37546,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 30,
-        "etm_180d": 0,
-        "vendor_180d": 30
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -38387,11 +38083,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 17,
-        "etm_180d": 0,
-        "vendor_180d": 17
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -38712,11 +38404,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 17,
-        "etm_180d": 0,
-        "vendor_180d": 17
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -39117,11 +38805,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -39394,11 +39078,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -39823,11 +39503,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 110,
-        "etm_180d": 0,
-        "vendor_180d": 110
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -40300,11 +39976,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 49,
-        "etm_90d": 0,
-        "vendor_90d": 114,
-        "etm_180d": 0,
-        "vendor_180d": 114
+        "vendor_30d": 52
       },
       "sales_history": [
         {
@@ -40801,11 +40473,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -41102,11 +40770,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 95,
-        "etm_180d": 0,
-        "vendor_180d": 95
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -41483,11 +41147,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 32,
-        "etm_180d": 0,
-        "vendor_180d": 32
+        "vendor_30d": 24
       },
       "sales_history": [
         {
@@ -41872,11 +41532,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -42341,11 +41997,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 115,
-        "etm_180d": 0,
-        "vendor_180d": 115
+        "vendor_30d": 9
       },
       "sales_history": [
         {
@@ -42866,11 +42518,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -43335,11 +42983,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 79,
-        "etm_180d": 0,
-        "vendor_180d": 79
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -43852,11 +43496,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 105,
-        "etm_180d": 0,
-        "vendor_180d": 105
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -44385,11 +44025,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -44814,11 +44450,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -45283,11 +44915,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 12,
-        "etm_180d": 0,
-        "vendor_180d": 12
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -45776,11 +45404,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 69,
-        "etm_180d": 0,
-        "vendor_180d": 69
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -46253,11 +45877,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 67,
-        "etm_180d": 0,
-        "vendor_180d": 67
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -46586,11 +46206,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -47103,11 +46719,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 38,
-        "etm_180d": 0,
-        "vendor_180d": 38
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -47540,11 +47152,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 61,
-        "etm_180d": 0,
-        "vendor_180d": 61
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -47969,11 +47577,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 35,
-        "etm_180d": 0,
-        "vendor_180d": 35
+        "vendor_30d": 17
       },
       "sales_history": [
         {
@@ -48350,11 +47954,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 10,
-        "etm_180d": 0,
-        "vendor_180d": 10
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -48715,11 +48315,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 42,
-        "etm_180d": 0,
-        "vendor_180d": 42
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -49112,11 +48708,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -49613,11 +49205,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 20,
-        "etm_90d": 0,
-        "vendor_90d": 98,
-        "etm_180d": 0,
-        "vendor_180d": 98
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -50130,11 +49718,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 32,
-        "etm_180d": 0,
-        "vendor_180d": 32
+        "vendor_30d": 30
       },
       "sales_history": [
         {
@@ -50583,11 +50167,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 35,
-        "etm_180d": 0,
-        "vendor_180d": 35
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -51036,11 +50616,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -51609,11 +51185,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 18,
-        "etm_180d": 0,
-        "vendor_180d": 18
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -52062,11 +51634,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 16,
-        "etm_180d": 0,
-        "vendor_180d": 16
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -52603,11 +52171,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 15,
-        "etm_180d": 0,
-        "vendor_180d": 15
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -53054,13 +52618,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 51
       },
       "sales_history": [
         {
@@ -53581,11 +53141,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -53970,11 +53526,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 40,
-        "etm_180d": 0,
-        "vendor_180d": 40
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -54349,11 +53901,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 8,
-        "vendor_90d": 73,
-        "etm_180d": 8,
-        "vendor_180d": 73
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -54840,11 +54388,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -55411,11 +54955,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -55902,11 +55442,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 164,
-        "etm_180d": 0,
-        "vendor_180d": 164
+        "vendor_30d": 4
       },
       "sales_history": [
         {
@@ -56441,11 +55977,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -56844,11 +56376,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -57239,11 +56767,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -57810,11 +57334,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -58317,11 +57837,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -58784,11 +58300,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -59235,11 +58747,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -59694,11 +59202,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 16,
-        "etm_180d": 0,
-        "vendor_180d": 16
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -60273,11 +59777,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -60660,11 +60160,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -61255,11 +60751,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -61618,11 +61110,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -62143,11 +61631,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 8,
-        "etm_90d": 0,
-        "vendor_90d": 95,
-        "etm_180d": 0,
-        "vendor_180d": 95
+        "vendor_30d": 11
       },
       "sales_history": [
         {
@@ -62474,11 +61958,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -62917,11 +62397,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -63432,11 +62908,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -64027,11 +63499,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -64622,11 +64090,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -65177,11 +64641,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -65772,11 +65232,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -66159,11 +65615,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -66757,11 +66209,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -67208,7 +66656,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -67218,11 +66666,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 13,
-        "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -67733,7 +67177,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 1,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -67743,11 +67187,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -68330,7 +67770,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -68340,11 +67780,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -68761,11 +68197,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -69254,11 +68686,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 13,
-        "etm_90d": 1,
-        "vendor_90d": 27,
-        "etm_180d": 1,
-        "vendor_180d": 27
+        "vendor_30d": 13
       },
       "sales_history": [
         {
@@ -69715,11 +69143,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 18,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -70256,11 +69680,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -70629,11 +70049,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 12,
-        "etm_180d": 0,
-        "vendor_180d": 12
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -70994,11 +70410,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 17,
-        "etm_180d": 0,
-        "vendor_180d": 20
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -71423,11 +70835,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -71808,7 +71216,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -71816,13 +71224,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 19,
-        "etm_90d": 0,
-        "vendor_90d": 25,
-        "etm_180d": 0,
-        "vendor_180d": 25
+        "vendor_30d": 30
       },
       "sales_history": [
         {
@@ -72277,11 +71681,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 6,
-        "vendor_90d": 8,
-        "etm_180d": 7,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -72688,7 +72088,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -72698,11 +72098,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 89,
-        "etm_180d": 0,
-        "vendor_180d": 89
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -73173,7 +72569,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -73183,11 +72579,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -73642,7 +73034,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -73652,11 +73044,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -74079,11 +73467,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 1,
-        "vendor_90d": 7,
-        "etm_180d": 1,
-        "vendor_180d": 7
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -74594,11 +73978,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -74973,11 +74353,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -75326,7 +74702,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -75336,11 +74712,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -75886,11 +75258,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 14,
-        "etm_180d": 0,
-        "vendor_180d": 14
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -76271,7 +75639,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -76281,11 +75649,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -76732,11 +76096,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 1,
-        "vendor_90d": 16,
-        "etm_180d": 1,
-        "vendor_180d": 16
+        "vendor_30d": 4
       },
       "sales_history": [
         {
@@ -77207,11 +76567,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -77442,7 +76798,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -77452,11 +76808,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 11,
-        "etm_90d": 1,
-        "vendor_90d": 31,
-        "etm_180d": 1,
-        "vendor_180d": 31
+        "vendor_30d": 11
       },
       "sales_history": [
         {
@@ -77911,11 +77263,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -78288,7 +77636,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -78298,11 +77646,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -78691,7 +78035,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -78701,11 +78045,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -79072,21 +78412,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -79515,7 +78851,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -79525,11 +78861,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -80072,11 +79404,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -80515,11 +79843,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -80966,11 +80290,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -81415,21 +80735,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 5,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -81788,11 +81104,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -82167,11 +81479,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -82520,7 +81828,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -82530,11 +81838,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -82917,11 +82221,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -83256,11 +82556,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -83571,11 +82867,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -83980,7 +83272,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -83990,11 +83282,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -84479,21 +83767,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -84912,15 +84196,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -85269,7 +84549,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -85279,11 +84559,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -85698,11 +84974,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -86139,7 +85411,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -86149,11 +85421,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -86544,11 +85812,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -86945,21 +86209,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -1,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 5,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -87398,11 +86658,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -87825,11 +87081,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -88242,7 +87494,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -88251,12 +87503,8 @@
         "vendor_1d": 0,
         "etm_7d": 0,
         "vendor_7d": 0,
-        "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 3,
-        "vendor_90d": 0,
-        "etm_180d": 3,
-        "vendor_180d": 0
+        "etm_30d": 3,
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -88733,7 +87981,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -88743,11 +87991,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -89226,11 +88470,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -89603,7 +88843,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -89613,11 +88853,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -89966,7 +89202,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -89976,11 +89212,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -90355,11 +89587,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -90796,7 +90024,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -90806,11 +90034,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -91167,7 +90391,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -91177,11 +90401,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -91636,11 +90856,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -92079,11 +91295,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -92506,11 +91718,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -92939,7 +92147,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -92949,11 +92157,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -93350,7 +92554,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -93360,11 +92564,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -93777,7 +92977,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -93787,11 +92987,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -94206,11 +93402,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -94561,11 +93753,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -94972,11 +94160,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -95223,11 +94407,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -95696,21 +94876,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -8,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 8,
         "etm_7d": 0,
         "vendor_7d": 8,
         "etm_30d": 0,
-        "vendor_30d": 11,
-        "etm_90d": 0,
-        "vendor_90d": 14,
-        "etm_180d": 0,
-        "vendor_180d": 24
+        "vendor_30d": 11
       },
       "sales_history": [
         {
@@ -96227,7 +95403,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -96237,11 +95413,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -96616,11 +95788,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -96995,11 +96163,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 1,
-        "vendor_30d": 1,
-        "etm_90d": 1,
-        "vendor_90d": 3,
-        "etm_180d": 1,
-        "vendor_180d": 4
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -97340,7 +96504,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -97350,11 +96514,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -97753,11 +96913,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -98156,11 +97312,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -98575,11 +97727,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -98990,15 +98138,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -99491,7 +98635,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -99501,11 +98645,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 40,
-        "etm_180d": 0,
-        "vendor_180d": 45
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -99984,11 +99124,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -100417,7 +99553,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -100427,11 +99563,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -100878,11 +100010,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -101223,7 +100351,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -101233,11 +100361,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -101628,11 +100752,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -102055,11 +101175,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -102490,11 +101606,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -102859,7 +101971,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -102869,11 +101981,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 5,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -103294,7 +102402,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -103304,11 +102412,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 12,
-        "etm_180d": 0,
-        "vendor_180d": 12
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -103827,11 +102931,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -104322,15 +103422,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 11
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -104825,11 +103921,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -105380,11 +104472,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 9,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -105819,15 +104907,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -106128,7 +105212,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -106138,11 +105222,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -106419,21 +105499,17 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -2,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 11
+        "vendor_30d": 4
       },
       "sales_history": [
         {
@@ -106888,11 +105964,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -107171,11 +106243,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -107486,11 +106554,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 7,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 5
       },
       "sales_history": [
         {
@@ -107985,11 +107049,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -108548,11 +107608,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -109055,11 +108111,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -109544,7 +108596,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -109554,11 +108606,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 7,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -109965,11 +109013,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -110246,7 +109290,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -110256,11 +109300,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -110515,11 +109555,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -110820,13 +109856,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -111297,11 +110329,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -111810,7 +110838,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -111820,11 +110848,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -112298,11 +111322,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 36,
-        "etm_90d": 6,
-        "vendor_90d": 124,
-        "etm_180d": 6,
-        "vendor_180d": 124
+        "vendor_30d": 85
       },
       "sales_history": [
         {
@@ -112888,7 +111908,7 @@
       ],
       "price_diff": 0.0,
       "stock_etm_diff": 0,
-      "stock_vendor_diff": 26000,
+      "stock_vendor_diff": 26260,
       "is_new": false,
       "sales": {
         "etm_1d": 0,
@@ -112896,11 +111916,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 113,
-        "etm_90d": 5,
-        "vendor_90d": 157,
-        "etm_180d": 5,
-        "vendor_180d": 157
+        "vendor_30d": 34
       },
       "sales_history": [
         {
@@ -113492,13 +112508,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 113,
-        "etm_90d": 3,
-        "vendor_90d": 114,
-        "etm_180d": 3,
-        "vendor_180d": 114
+        "vendor_30d": 23
       },
       "sales_history": [
         {
@@ -114091,11 +113103,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 26,
-        "etm_90d": 6,
-        "vendor_90d": 79,
-        "etm_180d": 6,
-        "vendor_180d": 79
+        "vendor_30d": 52
       },
       "sales_history": [
         {
@@ -114657,11 +113665,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 110,
-        "etm_90d": 2,
-        "vendor_90d": 110,
-        "etm_180d": 2,
-        "vendor_180d": 110
+        "vendor_30d": 20
       },
       "sales_history": [
         {
@@ -115111,11 +114115,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 75,
-        "etm_90d": 2,
-        "vendor_90d": 75,
-        "etm_180d": 2,
-        "vendor_180d": 75
+        "vendor_30d": 20
       },
       "sales_history": [
         {
@@ -115589,11 +114589,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -115835,11 +114831,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 1,
-        "vendor_90d": 8,
-        "etm_180d": 1,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -116089,11 +115081,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 28,
-        "etm_90d": 4,
-        "vendor_90d": 73,
-        "etm_180d": 4,
-        "vendor_180d": 73
+        "vendor_30d": 29
       },
       "sales_history": [
         {
@@ -116686,11 +115674,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 14,
-        "vendor_90d": 0,
-        "etm_180d": 14,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -117283,11 +116267,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 2,
-        "vendor_90d": 0,
-        "etm_180d": 2,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -117881,11 +116861,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 37,
-        "etm_90d": 3,
-        "vendor_90d": 44,
-        "etm_180d": 3,
-        "vendor_180d": 44
+        "vendor_30d": 38
       },
       "sales_history": [
         {
@@ -118398,11 +117374,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 35,
-        "vendor_90d": 0,
-        "etm_180d": 35,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -118995,11 +117967,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 10,
-        "vendor_90d": 0,
-        "etm_180d": 10,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -119592,11 +118560,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -119989,11 +118953,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -120050,11 +119010,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 39,
-        "etm_90d": 0,
-        "vendor_90d": 39,
-        "etm_180d": 0,
-        "vendor_180d": 39
+        "vendor_30d": 39
       },
       "sales_history": [
         {
@@ -120647,11 +119603,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 38,
-        "etm_90d": 0,
-        "vendor_90d": 38,
-        "etm_180d": 0,
-        "vendor_180d": 38
+        "vendor_30d": 38
       },
       "sales_history": [
         {
@@ -121244,11 +120196,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 35,
-        "etm_90d": 0,
-        "vendor_90d": 35,
-        "etm_180d": 0,
-        "vendor_180d": 35
+        "vendor_30d": 35
       },
       "sales_history": [
         {
@@ -121841,11 +120789,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -122030,11 +120974,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 15,
-        "etm_90d": 0,
-        "vendor_90d": 15,
-        "etm_180d": 0,
-        "vendor_180d": 15
+        "vendor_30d": 15
       },
       "sales_history": [
         {
@@ -122243,11 +121183,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 50,
-        "etm_90d": 0,
-        "vendor_90d": 50,
-        "etm_180d": 0,
-        "vendor_180d": 50
+        "vendor_30d": 50
       },
       "sales_history": [
         {
@@ -122840,11 +121776,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 41,
-        "etm_90d": 0,
-        "vendor_90d": 41,
-        "etm_180d": 0,
-        "vendor_180d": 41
+        "vendor_30d": 41
       },
       "sales_history": [
         {
@@ -123221,11 +122153,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 21,
-        "etm_90d": 0,
-        "vendor_90d": 22,
-        "etm_180d": 0,
-        "vendor_180d": 22
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -123766,15 +122694,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 7,
         "etm_7d": 0,
-        "vendor_7d": 16,
+        "vendor_7d": 20,
         "etm_30d": 0,
-        "vendor_30d": 45,
-        "etm_90d": 0,
-        "vendor_90d": 120,
-        "etm_180d": 0,
-        "vendor_180d": 128
+        "vendor_30d": 53
       },
       "sales_history": [
         {
@@ -124367,11 +123291,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 64,
-        "etm_180d": 0,
-        "vendor_180d": 64
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -124900,11 +123820,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -125479,13 +124395,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 14,
-        "etm_90d": 0,
-        "vendor_90d": 21,
-        "etm_180d": 0,
-        "vendor_180d": 21
+        "vendor_30d": 14
       },
       "sales_history": [
         {
@@ -126078,11 +124990,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -126441,13 +125349,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 5,
+        "vendor_7d": 6,
         "etm_30d": 0,
-        "vendor_30d": 21,
-        "etm_90d": 0,
-        "vendor_90d": 24,
-        "etm_180d": 0,
-        "vendor_180d": 25
+        "vendor_30d": 22
       },
       "sales_history": [
         {
@@ -126784,11 +125688,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 8,
-        "etm_90d": 0,
-        "vendor_90d": 14,
-        "etm_180d": 0,
-        "vendor_180d": 14
+        "vendor_30d": 9
       },
       "sales_history": [
         {
@@ -127333,11 +126233,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -127746,11 +126642,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 13,
-        "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_30d": 8
       },
       "sales_history": [
         {
@@ -128343,11 +127235,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 18,
-        "etm_90d": 0,
-        "vendor_90d": 289,
-        "etm_180d": 0,
-        "vendor_180d": 289
+        "vendor_30d": 18
       },
       "sales_history": [
         {
@@ -128940,11 +127828,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -129217,11 +128101,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -129602,15 +128482,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 16,
-        "etm_90d": 0,
-        "vendor_90d": 24,
-        "etm_180d": 0,
-        "vendor_180d": 24
+        "vendor_30d": 16
       },
       "sales_history": [
         {
@@ -130007,15 +128883,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 6,
         "etm_7d": 0,
-        "vendor_7d": 11,
+        "vendor_7d": 24,
         "etm_30d": 0,
-        "vendor_30d": 62,
-        "etm_90d": 0,
-        "vendor_90d": 137,
-        "etm_180d": 0,
-        "vendor_180d": 151
+        "vendor_30d": 68
       },
       "sales_history": [
         {
@@ -130458,11 +129330,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 141
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -130991,11 +129859,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 32,
-        "etm_90d": 0,
-        "vendor_90d": 64,
-        "etm_180d": 0,
-        "vendor_180d": 64
+        "vendor_30d": 32
       },
       "sales_history": [
         {
@@ -131538,13 +130402,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 9,
         "etm_30d": 0,
-        "vendor_30d": 9,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 9
       },
       "sales_history": [
         {
@@ -131729,11 +130589,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -132038,11 +130894,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -132491,11 +131343,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 13,
-        "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -133022,13 +131870,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 7,
         "etm_30d": 0,
-        "vendor_30d": 7,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -133437,11 +132281,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 7,
-        "etm_90d": 0,
-        "vendor_90d": 7,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -134030,15 +132870,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
         "vendor_7d": 4,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 5
       },
       "sales_history": [
         {
@@ -134599,11 +133435,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 11,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 11
+        "vendor_30d": 11
       },
       "sales_history": [
         {
@@ -135104,15 +133936,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -135469,15 +134297,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 8,
         "etm_7d": 0,
-        "vendor_7d": 12,
+        "vendor_7d": 29,
         "etm_30d": 1,
-        "vendor_30d": 44,
-        "etm_90d": 1,
-        "vendor_90d": 113,
-        "etm_180d": 1,
-        "vendor_180d": 113
+        "vendor_30d": 50
       },
       "sales_history": [
         {
@@ -136022,11 +134846,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 5,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -136577,13 +135397,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 3,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 10,
-        "etm_180d": 0,
-        "vendor_180d": 10
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -136976,11 +135792,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -137549,11 +136361,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 32,
-        "etm_180d": 0,
-        "vendor_180d": 32
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -138080,13 +136888,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 28,
         "etm_30d": 0,
-        "vendor_30d": 76,
-        "etm_90d": 0,
-        "vendor_90d": 110,
-        "etm_180d": 0,
-        "vendor_180d": 110
+        "vendor_30d": 82
       },
       "sales_history": [
         {
@@ -138487,11 +137291,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 38,
-        "etm_180d": 0,
-        "vendor_180d": 38
+        "vendor_30d": 38
       },
       "sales_history": [
         {
@@ -138988,11 +137788,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 43,
-        "etm_180d": 0,
-        "vendor_180d": 43
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -139569,11 +138365,7 @@
         "etm_7d": 0,
         "vendor_7d": 21,
         "etm_30d": 0,
-        "vendor_30d": 21,
-        "etm_90d": 0,
-        "vendor_90d": 98,
-        "etm_180d": 0,
-        "vendor_180d": 98
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -139958,11 +138750,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 21,
-        "etm_90d": 0,
-        "vendor_90d": 21,
-        "etm_180d": 0,
-        "vendor_180d": 21
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -140355,11 +139143,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -140862,13 +139646,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 5,
         "etm_30d": 0,
-        "vendor_30d": 8,
-        "etm_90d": 0,
-        "vendor_90d": 32,
-        "etm_180d": 0,
-        "vendor_180d": 32
+        "vendor_30d": 8
       },
       "sales_history": [
         {
@@ -141157,11 +139937,7 @@
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 10
       },
       "sales_history": [
         {
@@ -141602,11 +140378,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 8,
-        "etm_90d": 0,
-        "vendor_90d": 9,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 8
       },
       "sales_history": [
         {
@@ -142039,11 +140811,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 8
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -142634,11 +141402,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 10,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 11
+        "vendor_30d": 10
       },
       "sales_history": [
         {
@@ -143133,11 +141897,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -143400,11 +142160,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -143625,13 +142381,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 4,
         "etm_30d": 0,
-        "vendor_30d": 129,
-        "etm_90d": 0,
-        "vendor_90d": 140,
-        "etm_180d": 0,
-        "vendor_180d": 140
+        "vendor_30d": 125
       },
       "sales_history": [
         {
@@ -144070,11 +142822,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -144585,11 +143333,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -144756,11 +143500,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -144983,11 +143723,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -145290,11 +144026,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -145493,11 +144225,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -146088,11 +144816,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -146683,11 +145407,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -146950,11 +145670,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -147409,11 +146125,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -147564,11 +146276,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -147695,11 +146403,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -147930,11 +146634,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -148197,11 +146897,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 5,
-        "etm_90d": 0,
-        "vendor_90d": 29,
-        "etm_180d": 0,
-        "vendor_180d": 29
+        "vendor_30d": 5
       },
       "sales_history": [
         {
@@ -148776,11 +147472,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -148995,11 +147687,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -149326,11 +148014,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -149593,11 +148277,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -149764,11 +148444,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -149991,11 +148667,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -150498,11 +149170,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 90,
-        "etm_90d": 0,
-        "vendor_90d": 98,
-        "etm_180d": 0,
-        "vendor_180d": 98
+        "vendor_30d": 93
       },
       "sales_history": [
         {
@@ -151093,11 +149761,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -151480,11 +150144,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -151739,11 +150399,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -151926,11 +150582,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -152193,11 +150845,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -152364,11 +151012,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 77,
-        "etm_180d": 0,
-        "vendor_180d": 77
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -152679,11 +151323,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -152922,11 +151562,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -153189,11 +151825,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -153376,11 +152008,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 76,
-        "etm_90d": 0,
-        "vendor_90d": 76,
-        "etm_180d": 0,
-        "vendor_180d": 76
+        "vendor_30d": 76
       },
       "sales_history": [
         {
@@ -153789,11 +152417,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -154384,11 +153008,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 1,
-        "vendor_30d": 39,
-        "etm_90d": 1,
-        "vendor_90d": 105,
-        "etm_180d": 1,
-        "vendor_180d": 110
+        "vendor_30d": 54
       },
       "sales_history": [
         {
@@ -154979,13 +153599,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 5,
+        "vendor_7d": 10,
         "etm_30d": 0,
-        "vendor_30d": 102,
-        "etm_90d": 0,
-        "vendor_90d": 418,
-        "etm_180d": 0,
-        "vendor_180d": 422
+        "vendor_30d": 348
       },
       "sales_history": [
         {
@@ -155576,11 +154192,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 2,
-        "vendor_90d": 0,
-        "etm_180d": 2,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -156172,14 +154784,10 @@
       "sales": {
         "etm_1d": 0,
         "vendor_1d": 0,
-        "etm_7d": 0,
-        "vendor_7d": 31,
-        "etm_30d": 3,
-        "vendor_30d": 292,
-        "etm_90d": 43,
-        "vendor_90d": 694,
-        "etm_180d": 49,
-        "vendor_180d": 716
+        "etm_7d": 2,
+        "vendor_7d": 77,
+        "etm_30d": 4,
+        "vendor_30d": 361
       },
       "sales_history": [
         {
@@ -156770,13 +155378,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 26,
         "etm_30d": 0,
-        "vendor_30d": 76,
-        "etm_90d": 6,
-        "vendor_90d": 533,
-        "etm_180d": 10,
-        "vendor_180d": 543
+        "vendor_30d": 98
       },
       "sales_history": [
         {
@@ -157371,11 +155975,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 50
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -157966,15 +156566,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 217,
         "etm_7d": 0,
         "vendor_7d": 218,
         "etm_30d": 0,
-        "vendor_30d": 238,
-        "etm_90d": 8,
-        "vendor_90d": 401,
-        "etm_180d": 9,
-        "vendor_180d": 401
+        "vendor_30d": 259
       },
       "sales_history": [
         {
@@ -158480,11 +157076,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 44,
-        "etm_90d": 10,
-        "vendor_90d": 75,
-        "etm_180d": 10,
-        "vendor_180d": 75
+        "vendor_30d": 73
       },
       "sales_history": [
         {
@@ -158990,11 +157582,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 1,
-        "vendor_90d": 3,
-        "etm_180d": 1,
-        "vendor_180d": 3
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -159220,11 +157808,7 @@
         "etm_7d": 0,
         "vendor_7d": 9,
         "etm_30d": 0,
-        "vendor_30d": 10,
-        "etm_90d": 0,
-        "vendor_90d": 66,
-        "etm_180d": 0,
-        "vendor_180d": 68
+        "vendor_30d": 47
       },
       "sales_history": [
         {
@@ -159759,13 +158343,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 5,
         "etm_30d": 0,
-        "vendor_30d": 11,
-        "etm_90d": 0,
-        "vendor_90d": 68,
-        "etm_180d": 0,
-        "vendor_180d": 77
+        "vendor_30d": 43
       },
       "sales_history": [
         {
@@ -160356,13 +158936,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 5,
         "etm_30d": 0,
-        "vendor_30d": 18,
-        "etm_90d": 0,
-        "vendor_90d": 57,
-        "etm_180d": 0,
-        "vendor_180d": 61
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -160929,13 +159505,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 7,
         "etm_30d": 0,
-        "vendor_30d": 20,
-        "etm_90d": 0,
-        "vendor_90d": 30,
-        "etm_180d": 0,
-        "vendor_180d": 30
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -161526,13 +160098,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 63,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 70,
-        "etm_90d": 0,
-        "vendor_90d": 85,
-        "etm_180d": 0,
-        "vendor_180d": 85
+        "vendor_30d": 8
       },
       "sales_history": [
         {
@@ -161931,13 +160499,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 3,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 3,
-        "vendor_90d": 20,
-        "etm_180d": 3,
-        "vendor_180d": 20
+        "vendor_30d": 10
       },
       "sales_history": [
         {
@@ -162472,13 +161036,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 65,
+        "vendor_7d": 6,
         "etm_30d": 0,
-        "vendor_30d": 83,
-        "etm_90d": 0,
-        "vendor_90d": 97,
-        "etm_180d": 0,
-        "vendor_180d": 97
+        "vendor_30d": 27
       },
       "sales_history": [
         {
@@ -162901,13 +161461,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 4,
         "etm_30d": 0,
-        "vendor_30d": 7,
-        "etm_90d": 0,
-        "vendor_90d": 9,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -163292,11 +161848,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 9,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -163671,13 +162223,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 51,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 72,
-        "etm_90d": 0,
-        "vendor_90d": 112,
-        "etm_180d": 0,
-        "vendor_180d": 118
+        "vendor_30d": 23
       },
       "sales_history": [
         {
@@ -164054,11 +162602,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 40,
-        "etm_180d": 0,
-        "vendor_180d": 41
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -164579,11 +163123,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 16,
-        "etm_180d": 0,
-        "vendor_180d": 16
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -165112,11 +163652,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -165445,11 +163981,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -165966,15 +164498,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
-        "vendor_7d": 4,
+        "vendor_7d": 7,
         "etm_30d": 0,
-        "vendor_30d": 64,
-        "etm_90d": 0,
-        "vendor_90d": 685,
-        "etm_180d": 0,
-        "vendor_180d": 685
+        "vendor_30d": 625
       },
       "sales_history": [
         {
@@ -166495,11 +165023,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 261,
-        "etm_180d": 0,
-        "vendor_180d": 261
+        "vendor_30d": 261
       },
       "sales_history": [
         {
@@ -167004,11 +165528,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 262,
-        "etm_180d": 0,
-        "vendor_180d": 262
+        "vendor_30d": 261
       },
       "sales_history": [
         {
@@ -167513,11 +166033,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 111,
-        "etm_180d": 0,
-        "vendor_180d": 111
+        "vendor_30d": 111
       },
       "sales_history": [
         {
@@ -167964,7 +166480,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -167974,11 +166490,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -168367,15 +166879,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 2,
         "etm_7d": 0,
-        "vendor_7d": 68,
+        "vendor_7d": 7,
         "etm_30d": 0,
-        "vendor_30d": 68,
-        "etm_90d": 1,
-        "vendor_90d": 68,
-        "etm_180d": 1,
-        "vendor_180d": 68
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -168936,11 +167444,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 5
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -169381,11 +167885,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -169850,11 +168350,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -170309,7 +168805,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -170319,11 +168815,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -170868,11 +169360,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -171327,13 +169815,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 1,
+        "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 19,
-        "etm_90d": 0,
-        "vendor_90d": 73,
-        "etm_180d": 0,
-        "vendor_180d": 77
+        "vendor_30d": 36
       },
       "sales_history": [
         {
@@ -171790,11 +170274,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -172355,11 +170835,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -172856,11 +171332,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -173299,7 +171771,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -173309,11 +171781,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -173658,11 +172126,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -174175,11 +172639,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 6,
-        "etm_90d": 0,
-        "vendor_90d": 6,
-        "etm_180d": 0,
-        "vendor_180d": 6
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -174516,11 +172976,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -175055,13 +173511,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 0,
+        "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 9,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 9
       },
       "sales_history": [
         {
@@ -175558,11 +174010,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -175841,11 +174289,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 14,
-        "vendor_90d": 72,
-        "etm_180d": 16,
-        "vendor_180d": 73
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -176412,13 +174856,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 2,
+        "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 0,
-        "vendor_90d": 38,
-        "etm_180d": 0,
-        "vendor_180d": 38
+        "vendor_30d": 32
       },
       "sales_history": [
         {
@@ -176987,11 +175427,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -177331,14 +175767,10 @@
       "sales": {
         "etm_1d": 0,
         "vendor_1d": 0,
-        "etm_7d": 0,
+        "etm_7d": 2,
         "vendor_7d": 0,
         "etm_30d": 6,
-        "vendor_30d": 2,
-        "etm_90d": 10,
-        "vendor_90d": 101,
-        "etm_180d": 10,
-        "vendor_180d": 127
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -177849,11 +176281,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 7,
-        "vendor_90d": 5,
-        "etm_180d": 7,
-        "vendor_180d": 5
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -178244,11 +176672,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -178767,7 +177191,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -178777,11 +177201,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -179092,7 +177512,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -179102,11 +177522,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -179419,11 +177835,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -179934,7 +178346,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -179944,11 +178356,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -180531,7 +178939,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -180541,11 +178949,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -181128,7 +179532,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -181138,11 +179542,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -181653,7 +180053,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -181663,11 +180063,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -182106,11 +180502,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -182485,11 +180877,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 17,
-        "etm_180d": 0,
-        "vendor_180d": 17
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -182920,11 +181308,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -183339,7 +181723,7 @@
       "sources": [
         "EKF: ПЛК PRO-Logic"
       ],
-      "price_diff": 0,
+      "price_diff": 0.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -183349,11 +181733,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -183944,11 +182324,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -184539,11 +182915,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -185102,11 +183474,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -185641,11 +184009,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -186236,11 +184600,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -186759,11 +185119,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -187018,11 +185374,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -187615,11 +185967,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 19,
-        "etm_180d": 0,
-        "vendor_180d": 19
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -188212,11 +186560,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -188809,11 +187153,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -189390,11 +187730,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 24,
-        "etm_180d": 0,
-        "vendor_180d": 24
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -189915,11 +188251,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -190496,11 +188828,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -191093,11 +189421,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -191418,11 +189742,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -191779,15 +190099,11 @@
       "is_new": false,
       "sales": {
         "etm_1d": 0,
-        "vendor_1d": 0,
+        "vendor_1d": 1,
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -192380,11 +190696,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -192977,11 +191289,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -193558,11 +191866,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 4,
-        "etm_180d": 0,
-        "vendor_180d": 4
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -194091,11 +192395,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 9
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -194632,11 +192932,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -195109,11 +193405,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -195706,11 +193998,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -196239,11 +194527,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 46,
-        "etm_180d": 0,
-        "vendor_180d": 46
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -196812,11 +195096,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 55,
-        "etm_180d": 0,
-        "vendor_180d": 55
+        "vendor_30d": 7
       },
       "sales_history": [
         {
@@ -197209,11 +195489,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 0,
-        "vendor_90d": 69,
-        "etm_180d": 0,
-        "vendor_180d": 69
+        "vendor_30d": 65
       },
       "sales_history": [
         {
@@ -197558,11 +195834,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 15,
-        "etm_180d": 0,
-        "vendor_180d": 15
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -198027,11 +196299,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 7,
-        "etm_180d": 0,
-        "vendor_180d": 7
+        "vendor_30d": 6
       },
       "sales_history": [
         {
@@ -198560,11 +196828,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 11,
-        "etm_180d": 0,
-        "vendor_180d": 16
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -199109,11 +197373,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 4,
-        "etm_90d": 0,
-        "vendor_90d": 25,
-        "etm_180d": 0,
-        "vendor_180d": 25
+        "vendor_30d": 4
       },
       "sales_history": [
         {
@@ -199552,13 +197812,9 @@
         "etm_1d": 0,
         "vendor_1d": 0,
         "etm_7d": 0,
-        "vendor_7d": 17,
+        "vendor_7d": 18,
         "etm_30d": 0,
-        "vendor_30d": 21,
-        "etm_90d": 1,
-        "vendor_90d": 26,
-        "etm_180d": 1,
-        "vendor_180d": 27
+        "vendor_30d": 21
       },
       "sales_history": [
         {
@@ -200135,11 +198391,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 8,
-        "etm_180d": 0,
-        "vendor_180d": 13
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -200658,11 +198910,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 2,
-        "vendor_90d": 1,
-        "etm_180d": 2,
-        "vendor_180d": 2
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201253,11 +199501,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201328,11 +199572,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201403,11 +199643,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201478,11 +199714,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201553,11 +199785,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201628,11 +199856,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201703,11 +199927,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201778,11 +199998,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201853,11 +200069,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201928,11 +200140,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -201979,11 +200187,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202574,11 +200778,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202649,11 +200849,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202724,11 +200920,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202799,11 +200991,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202874,11 +201062,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -202949,11 +201133,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -203528,11 +201708,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203603,11 +201779,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203662,11 +201834,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203737,11 +201905,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203796,11 +201960,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203839,11 +201999,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203914,11 +202070,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -203989,11 +202141,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204064,11 +202212,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204139,11 +202283,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204214,11 +202354,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204273,11 +202409,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204332,11 +202464,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204407,11 +202535,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204466,11 +202590,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204541,11 +202661,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204616,11 +202732,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204691,11 +202803,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204766,11 +202874,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204841,11 +202945,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204916,11 +203016,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -204993,11 +203089,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -205590,11 +203682,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 3,
-        "etm_180d": 0,
-        "vendor_180d": 3
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -206187,11 +204275,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -206784,11 +204868,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -207381,11 +205461,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -207978,11 +206054,7 @@
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 3,
-        "etm_90d": 0,
-        "vendor_90d": 16,
-        "etm_180d": 0,
-        "vendor_180d": 16
+        "vendor_30d": 3
       },
       "sales_history": [
         {
@@ -208575,11 +206647,7 @@
         "etm_7d": 0,
         "vendor_7d": 0,
         "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 0
       },
       "sales_history": [
         {
@@ -209172,11 +207240,7 @@
         "etm_7d": 0,
         "vendor_7d": 2,
         "etm_30d": 0,
-        "vendor_30d": 2,
-        "etm_90d": 0,
-        "vendor_90d": 2,
-        "etm_180d": 0,
-        "vendor_180d": 2
+        "vendor_30d": 2
       },
       "sales_history": [
         {
@@ -209433,11 +207497,7 @@
         "etm_7d": 0,
         "vendor_7d": 1,
         "etm_30d": 0,
-        "vendor_30d": 1,
-        "etm_90d": 0,
-        "vendor_90d": 1,
-        "etm_180d": 0,
-        "vendor_180d": 1
+        "vendor_30d": 1
       },
       "sales_history": [
         {
@@ -209796,77 +207856,80 @@
     }
   ],
   "available_dates": [
-    "2026-12-20",
-    "2026-12-18",
-    "2026-12-17",
-    "2026-12-16",
-    "2026-12-15",
-    "2026-12-14",
-    "2026-12-11",
-    "2026-12-10",
-    "2026-12-09",
-    "2026-12-08",
-    "2026-12-07",
-    "2026-12-04",
-    "2026-12-03",
-    "2026-12-02",
-    "2026-12-01",
-    "2026-11-30",
-    "2026-11-27",
-    "2026-11-26",
-    "2026-11-25",
-    "2026-11-24",
-    "2026-11-23",
-    "2026-11-20",
-    "2026-11-19",
-    "2026-11-18",
-    "2026-11-17",
-    "2026-11-16",
-    "2026-11-13",
-    "2026-11-10",
-    "2026-11-09",
-    "2026-11-06",
-    "2026-11-05",
-    "2026-11-03",
-    "2026-11-02",
-    "2026-10-30",
-    "2026-10-29",
-    "2026-10-28",
-    "2026-10-27",
-    "2026-10-26",
-    "2026-10-23",
-    "2026-10-22",
-    "2026-10-21",
-    "2026-10-20",
-    "2026-10-19",
-    "2026-10-16",
-    "2026-10-15",
-    "2026-10-14",
-    "2026-10-13",
-    "2026-10-12",
-    "2026-10-11",
-    "2026-10-09",
-    "2026-10-07",
-    "2026-10-06",
-    "2026-10-05",
-    "2026-10-04",
-    "2026-10-02",
-    "2026-10-01",
-    "2026-09-30",
-    "2026-09-29",
-    "2026-09-28",
-    "2026-09-27",
-    "2026-09-26",
-    "2026-09-25",
-    "2026-09-24",
-    "2026-09-23",
-    "2026-09-22",
-    "2026-09-21",
-    "2026-09-20",
-    "2026-09-19",
-    "2026-09-18",
+    "2026-09-16",
     "2026-09-17",
-    "2026-09-16"
+    "2026-09-18",
+    "2026-09-19",
+    "2026-09-20",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-26",
+    "2026-09-27",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-20"
   ],
   "history_meta": {
     "schema_version": 3,
