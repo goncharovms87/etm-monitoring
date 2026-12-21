@@ -27,9 +27,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 INPUT_FILE = "photo_items.tsv"
 OUTPUT_FILE = "photos.html"
 
-NAVIGATION_TIMEOUT = 45000
-IMAGE_WAIT_TIMEOUT = 15000
-NAVIGATION_RETRIES = 2
+NAVIGATION_TIMEOUT = 60000
+IMAGE_WAIT_TIMEOUT = 18000
+NAVIGATION_RETRIES = 3
 
 
 def load_items(path):
