@@ -25,11 +25,21 @@ jobs:
           python -m pip install -r requirements.txt
           python -m playwright install chromium
 
+      - name: Проверка рабочего дня (будни, кроме праздников и 30.12–10.01)
+        id: workday
+        shell: powershell
+        run: |
+          python workday.py
+          if ($LASTEXITCODE -eq 0) { Add-Content -Path $env:GITHUB_OUTPUT -Value "run=true" -Encoding ascii } else { Add-Content -Path $env:GITHUB_OUTPUT -Value "run=false" -Encoding ascii }
+          exit 0
+
       - name: Сбор новостей конкурентов за последнюю неделю
+        if: steps.workday.outputs.run == 'true'
         run: |
           python news_scraper.py --days ${{ github.event.inputs.days || '7' }} --merge
 
       - name: Фиксация изменений и отправка в репозиторий
+        if: steps.workday.outputs.run == 'true'
         shell: cmd
         run: |
           git config user.name "github-actions[bot]"

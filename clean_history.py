@@ -24,8 +24,6 @@ for filename in history_files:
                     item["stock_vendor"] = v - 26000
                 elif v >= 2600:
                     item["stock_vendor"] = v - 2600
-                elif v == 260:
-                    item["stock_vendor"] = 0
             snapshots.append((filename.replace(".json", ""), data))
     except Exception as e:
         print(f"Ошибка чтения {filename}: {e}")

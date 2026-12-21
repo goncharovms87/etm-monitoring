@@ -7,7 +7,11 @@ from datetime import datetime, timezone, timedelta
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
+from workday import is_parsing_day, moscow_today, skip_reason
+
 sys.stdout.reconfigure(encoding="utf-8")
+
+PARSER_VERSION = "4.4-date-safe-workdays"
 
 # ============================================================
 # НАСТРОЙКИ
@@ -310,14 +314,22 @@ def parse_stock(text):
     Точный парсинг остатков с учетом разделителей тысяч (1 943 шт.):
     - Захватывает группы цифр с пробелами перед 'шт'
     - Корректно раскладывает по складам [ЭТМ, Вендор]
+    - Предварительно удаляет даты (в т.ч. 'готовность к отгрузке 26.12.2026'),
+      чтобы последние цифры даты не склеивались с количеством 'шт' (артефакт 26000)
     """
     # Заменяем неразрывные пробелы на обычные
     norm = normalize_text(text).replace("\u00a0", " ")
     stock_etm = 0
     stock_vendor = 0
 
+    # Удаляем даты в форматах 26.12.2026, 26.12.26, 26/12/2026, 2026-12-26 и 26.12,
+    # чтобы они не попадали в числовой захват перед 'шт'
+    norm = re.sub(r"\b\d{1,2}[./]\d{1,2}[./]\d{2,4}\b", " ", norm)
+    norm = re.sub(r"\b\d{4}-\d{2}-\d{2}\b", " ", norm)
+    norm = re.sub(r"\b\d{1,2}[./]\d{1,2}\b", " ", norm)
+
     # Захватываем число с возможными пробелами внутри тысяч: например "1 943", "12 214"
-    raw_matches = re.findall(r"(\d[\d\s]{0,8})\s*шт\b", norm, re.IGNORECASE)
+    raw_matches = re.findall(r"(?<![\d.,])(\d[\d\s]{0,8})\s*шт\b", norm, re.IGNORECASE)
     
     matches = []
     for m in raw_matches:
@@ -645,7 +657,7 @@ def save_with_history(payload):
     from math import ceil
 
     os.makedirs("history", exist_ok=True)
-    today = datetime.now(timezone.utc).date()
+    today = moscow_today()
     today_str = today.isoformat()
     today_history_file = os.path.join("history", f"{today_str}.json")
 
@@ -904,12 +916,19 @@ def save_with_history(payload):
         "warning": "Убыль запасов — косвенная оценка. Пополнение между снимками может скрывать продажи. Интервалы с пропусками не распределяются по отдельным дням.",
     }
 
-    payload["parser_version"] = "4.3-network-guard-diagnostics"
+    payload["parser_version"] = PARSER_VERSION
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
 
 def main():
+    reason = skip_reason()
+    if reason:
+        print(f"Парсинг пропущен: {moscow_today().isoformat()} — {reason}. "
+              f"Парсинг выполняется только в рабочие дни (пн–пт, кроме праздников); "
+              f"в период 30.12–10.01 сбор не проводится.")
+        return
+
     started = time.time()
     collected = {}
     errors = []
@@ -1020,7 +1039,7 @@ def main():
 
     payload = {
         "last_updated": datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC"),
-        "parser_version": "4.3-network-guard-diagnostics",
+        "parser_version": PARSER_VERSION,
         "elapsed_seconds": round(elapsed, 1),
         "total_items": len(items),
         "statistics": {
