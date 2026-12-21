@@ -33,6 +33,8 @@ try:
 except Exception:  # pragma: no cover
     sync_playwright = None
 
+from workday import is_parsing_day, moscow_today, skip_reason
+
 sys.stdout.reconfigure(encoding="utf-8")
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -771,6 +773,13 @@ def main():
     parser.add_argument("--no-enrich", action="store_true", help="Не загружать описания статей")
     parser.add_argument("--output", default=NEWS_FILE)
     args = parser.parse_args()
+
+    reason = skip_reason()
+    if reason:
+        print(f"Парсинг новостей пропущен: {moscow_today().isoformat()} — {reason}. "
+              f"Сбор выполняется только в рабочие дни (пн–пт, кроме праздников); "
+              f"в период 30.12–10.01 сбор не проводится.")
+        return
 
     today = date.today()
     until = date.fromisoformat(args.until) if args.until else today

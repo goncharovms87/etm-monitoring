@@ -3,7 +3,7 @@ name: Daily ETM Scraper
 on:
   schedule:
     # Только рабочие дни (пн–пт), 06:00 МСК. Праздники и 30.12–10.01 дополнительно
-    # отсекаются проверкой workday.py в шагах workflow.
+    # отсекаются проверкой workday.skip_reason() в scraper.py.
     - cron: '0 3 * * 1-5'
   workflow_dispatch:
 
@@ -21,26 +21,16 @@ jobs:
           python -m pip install -r requirements.txt
           python -m playwright install chromium
 
-      - name: Проверка рабочего дня (будни, кроме праздников и 30.12–10.01)
-        id: workday
-        shell: powershell
-        run: |
-          python workday.py
-          if ($LASTEXITCODE -eq 0) { Add-Content -Path $env:GITHUB_OUTPUT -Value "run=true" -Encoding ascii } else { Add-Content -Path $env:GITHUB_OUTPUT -Value "run=false" -Encoding ascii }
-          exit 0
 
       - name: Проверка доступности ЭТМ перед полным сбором
-        if: steps.workday.outputs.run == 'true'
         run: |
           python -c "from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(channel='chrome', headless=True); page=b.new_page(); page.goto('https://www.etm.ru/catalog/751010_kontrollery_i_moduli_svobodnoprogrammiruemye-23_keaz', wait_until='domcontentloaded', timeout=45000); print('ЭТМ доступен:', page.url); b.close(); p.stop()"
 
       - name: Запуск быстрого сбора данных
-        if: steps.workday.outputs.run == 'true'
         run: |
           python scraper.py
 
       - name: Фиксация изменений и отправка в репозиторий
-        if: steps.workday.outputs.run == 'true'
         shell: cmd
         run: |
           git config user.name "github-actions[bot]"
