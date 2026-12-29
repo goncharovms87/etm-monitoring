@@ -1,16 +1,16 @@
 {
-  "last_updated": "29.12.2026 07:20 UTC",
+  "last_updated": "29.12.2026 07:44 UTC",
   "parser_version": "4.4-date-safe-workdays",
-  "elapsed_seconds": 1097.3,
-  "total_items": 487,
+  "elapsed_seconds": 1066.3,
+  "total_items": 488,
   "statistics": {
     "categories": 25,
     "pages": 93,
     "cards_seen": 694,
-    "relevant": 573,
-    "added": 487,
+    "relevant": 574,
+    "added": 488,
     "by_product_type": {
-      "I/O module": 186,
+      "I/O module": 187,
       "Communication module": 76,
       "PLC": 61,
       "Other module": 56,
@@ -24,7 +24,7 @@
       "ОВЕН": 108,
       "ONI": 101,
       "Systeme Electric": 88,
-      "EKF": 68,
+      "EKF": 69,
       "Segnetics": 37,
       "КЭАЗ": 35,
       "DKC": 26,
@@ -190,10 +190,10 @@
       "category": "EKF: ПЛК PRO-Logic",
       "pages": 10,
       "cards_seen": 80,
-      "relevant": 66,
-      "added": 66,
-      "unique_after": 415,
-      "unique_added": 66
+      "relevant": 67,
+      "added": 67,
+      "unique_after": 416,
+      "unique_added": 67
     },
     {
       "category": "DKC: C1000",
@@ -201,7 +201,7 @@
       "cards_seen": 38,
       "relevant": 26,
       "added": 26,
-      "unique_after": 441,
+      "unique_after": 442,
       "unique_added": 26
     },
     {
@@ -210,7 +210,7 @@
       "cards_seen": 56,
       "relevant": 37,
       "added": 37,
-      "unique_after": 478,
+      "unique_after": 479,
       "unique_added": 37
     },
     {
@@ -219,7 +219,7 @@
       "cards_seen": 9,
       "relevant": 9,
       "added": 9,
-      "unique_after": 487,
+      "unique_after": 488,
       "unique_added": 9
     },
     {
@@ -228,7 +228,7 @@
       "cards_seen": 0,
       "relevant": 0,
       "added": 0,
-      "unique_after": 487,
+      "unique_after": 488,
       "unique_added": 0
     },
     {
@@ -237,7 +237,7 @@
       "cards_seen": 0,
       "relevant": 0,
       "added": 0,
-      "unique_after": 487,
+      "unique_after": 488,
       "unique_added": 0
     },
     {
@@ -246,7 +246,7 @@
       "cards_seen": 16,
       "relevant": 0,
       "added": 0,
-      "unique_after": 487,
+      "unique_after": 488,
       "unique_added": 0
     },
     {
@@ -255,7 +255,7 @@
       "cards_seen": 16,
       "relevant": 0,
       "added": 0,
-      "unique_after": 487,
+      "unique_after": 488,
       "unique_added": 0
     }
   ],
@@ -76471,7 +76471,7 @@
       "vendor_code": "МВ210-214",
       "name": "Модули дискретного ввода (Ethernet) МВ210-214",
       "product_type": "Communication module",
-      "price": 21533.0,
+      "price": 20887.01,
       "stock_etm": 0,
       "stock_vendor": 8,
       "stock_all": [
@@ -76481,7 +76481,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -645.99,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -114943,7 +114943,7 @@
       "vendor_code": "ПЛК110-220.30-ТЛ",
       "name": "Контроллер логический программируемый ПЛК110-220.30-ТЛ [М02]",
       "product_type": "PLC",
-      "price": 48299.81,
+      "price": 46850.81,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -114951,7 +114951,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1449.0,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -121609,7 +121609,7 @@
       "vendor_code": "СУНА-121.220.08.00",
       "name": "Контроллер управления насосами СУНА-121.220.08.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -121617,7 +121617,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -206578,6 +206578,411 @@
       ]
     },
     {
+      "category": "EKF: ПЛК PRO-Logic",
+      "category_brand_hint": "EKF",
+      "etm_code": "7784276",
+      "brand": "EKF",
+      "vendor_code": "REMF-A-4AI",
+      "name": "Модуль аналогового ввода REMF 4 PRO-Logic",
+      "product_type": "I/O module",
+      "price": 8434.32,
+      "stock_etm": 1,
+      "stock_vendor": 0,
+      "stock_all": [
+        1
+      ],
+      "url": "https://www.etm.ru/cat/nn/7784276",
+      "sources": [
+        "EKF: ПЛК PRO-Logic"
+      ],
+      "price_diff": 0.0,
+      "stock_etm_diff": 0,
+      "stock_vendor_diff": 0,
+      "is_new": true,
+      "sales": {
+        "etm_1d": 0,
+        "vendor_1d": 0,
+        "etm_7d": 0,
+        "vendor_7d": 0,
+        "etm_30d": 0,
+        "vendor_30d": 0,
+        "etm_90d": 0,
+        "vendor_90d": 0,
+        "etm_180d": 0,
+        "vendor_180d": 0
+      },
+      "sales_history": [
+        {
+          "start_date": "2026-09-16",
+          "end_date": "2026-09-17",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-17",
+          "end_date": "2026-09-18",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-18",
+          "end_date": "2026-09-19",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-19",
+          "end_date": "2026-09-20",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-20",
+          "end_date": "2026-09-21",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-21",
+          "end_date": "2026-09-22",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-22",
+          "end_date": "2026-09-23",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-23",
+          "end_date": "2026-09-24",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-24",
+          "end_date": "2026-09-25",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-25",
+          "end_date": "2026-09-26",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-26",
+          "end_date": "2026-09-27",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-27",
+          "end_date": "2026-09-28",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-28",
+          "end_date": "2026-09-29",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-29",
+          "end_date": "2026-09-30",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-09-30",
+          "end_date": "2026-10-01",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-01",
+          "end_date": "2026-10-02",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-02",
+          "end_date": "2026-10-04",
+          "interval_days": 2,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-04",
+          "end_date": "2026-10-05",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-05",
+          "end_date": "2026-10-06",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-06",
+          "end_date": "2026-10-07",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-07",
+          "end_date": "2026-10-09",
+          "interval_days": 2,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-09",
+          "end_date": "2026-10-11",
+          "interval_days": 2,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-11",
+          "end_date": "2026-10-12",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-12",
+          "end_date": "2026-10-13",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-13",
+          "end_date": "2026-10-14",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-14",
+          "end_date": "2026-10-15",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-15",
+          "end_date": "2026-10-16",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-16",
+          "end_date": "2026-10-19",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-19",
+          "end_date": "2026-10-20",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-20",
+          "end_date": "2026-10-21",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-21",
+          "end_date": "2026-10-22",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-22",
+          "end_date": "2026-10-23",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-23",
+          "end_date": "2026-10-26",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-26",
+          "end_date": "2026-10-27",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-27",
+          "end_date": "2026-10-28",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-28",
+          "end_date": "2026-10-29",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-29",
+          "end_date": "2026-10-30",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-10-30",
+          "end_date": "2026-11-02",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-03",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-03",
+          "end_date": "2026-11-05",
+          "interval_days": 2,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-05",
+          "end_date": "2026-11-06",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-06",
+          "end_date": "2026-11-09",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-09",
+          "end_date": "2026-11-10",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-13",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-13",
+          "end_date": "2026-11-16",
+          "interval_days": 3,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        },
+        {
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-17",
+          "interval_days": 1,
+          "etm": 0,
+          "vendor": 0,
+          "method": "stock_depletion_estimate"
+        }
+      ]
+    },
+    {
       "category": "DKC: C1000",
       "category_brand_hint": "DKC",
       "etm_code": "1836883",
@@ -230632,7 +231037,7 @@
     "snapshot_quality": {
       "baseline_items_median": 617,
       "minimum_items": 432,
-      "current_items": 487,
+      "current_items": 488,
       "current_snapshot_saved": true,
       "current_date": "2026-12-29",
       "previous_valid_snapshot": "2026-12-28",
