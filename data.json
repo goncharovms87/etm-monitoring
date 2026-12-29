@@ -1,16 +1,16 @@
 {
-  "last_updated": "29.12.2026 07:44 UTC",
+  "last_updated": "29.12.2026 10:42 UTC",
   "parser_version": "4.4-date-safe-workdays",
-  "elapsed_seconds": 1066.3,
-  "total_items": 488,
+  "elapsed_seconds": 1099.0,
+  "total_items": 487,
   "statistics": {
     "categories": 25,
     "pages": 93,
     "cards_seen": 694,
-    "relevant": 574,
-    "added": 488,
+    "relevant": 573,
+    "added": 487,
     "by_product_type": {
-      "I/O module": 187,
+      "I/O module": 186,
       "Communication module": 76,
       "PLC": 61,
       "Other module": 56,
@@ -24,7 +24,7 @@
       "ОВЕН": 108,
       "ONI": 101,
       "Systeme Electric": 88,
-      "EKF": 69,
+      "EKF": 68,
       "Segnetics": 37,
       "КЭАЗ": 35,
       "DKC": 26,
@@ -190,10 +190,10 @@
       "category": "EKF: ПЛК PRO-Logic",
       "pages": 10,
       "cards_seen": 80,
-      "relevant": 67,
-      "added": 67,
-      "unique_after": 416,
-      "unique_added": 67
+      "relevant": 66,
+      "added": 66,
+      "unique_after": 415,
+      "unique_added": 66
     },
     {
       "category": "DKC: C1000",
@@ -201,7 +201,7 @@
       "cards_seen": 38,
       "relevant": 26,
       "added": 26,
-      "unique_after": 442,
+      "unique_after": 441,
       "unique_added": 26
     },
     {
@@ -210,7 +210,7 @@
       "cards_seen": 56,
       "relevant": 37,
       "added": 37,
-      "unique_after": 479,
+      "unique_after": 478,
       "unique_added": 37
     },
     {
@@ -219,7 +219,7 @@
       "cards_seen": 9,
       "relevant": 9,
       "added": 9,
-      "unique_after": 488,
+      "unique_after": 487,
       "unique_added": 9
     },
     {
@@ -228,7 +228,7 @@
       "cards_seen": 0,
       "relevant": 0,
       "added": 0,
-      "unique_after": 488,
+      "unique_after": 487,
       "unique_added": 0
     },
     {
@@ -237,7 +237,7 @@
       "cards_seen": 0,
       "relevant": 0,
       "added": 0,
-      "unique_after": 488,
+      "unique_after": 487,
       "unique_added": 0
     },
     {
@@ -246,7 +246,7 @@
       "cards_seen": 16,
       "relevant": 0,
       "added": 0,
-      "unique_after": 488,
+      "unique_after": 487,
       "unique_added": 0
     },
     {
@@ -255,7 +255,7 @@
       "cards_seen": 16,
       "relevant": 0,
       "added": 0,
-      "unique_after": 488,
+      "unique_after": 487,
       "unique_added": 0
     }
   ],
@@ -73440,7 +73440,7 @@
       "vendor_code": "МК210-312",
       "name": "Модуль дискретного ввода-вывода МК210-312",
       "product_type": "I/O module",
-      "price": 16043.0,
+      "price": 15561.71,
       "stock_etm": 3,
       "stock_vendor": 0,
       "stock_all": [
@@ -73450,7 +73450,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -481.29,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -73965,7 +73965,7 @@
       "vendor_code": "ПЛК210-12-CS",
       "name": "Контроллер логический программируемый ПЛК210-12-CS24 DI (8-быстрые до 100 кГц, 16-до 300 Гц), 12 DO (12-э/м реле)",
       "product_type": "Programmable relay",
-      "price": 65697.01,
+      "price": 63726.09,
       "stock_etm": 2,
       "stock_vendor": 1,
       "stock_all": [
@@ -73976,7 +73976,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1970.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": -1,
       "is_new": false,
@@ -74475,7 +74475,7 @@
       "vendor_code": "МВ210-221",
       "name": "Модуль дискретного ввода (Ethernet) МВ210-221",
       "product_type": "Communication module",
-      "price": 15311.0,
+      "price": 14851.67,
       "stock_etm": 0,
       "stock_vendor": 20,
       "stock_all": [
@@ -74485,7 +74485,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -459.33,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -75986,7 +75986,7 @@
       "vendor_code": "МВ210-202",
       "name": "Модуль дискретного ввода (Ethernet) МВ210-202",
       "product_type": "Communication module",
-      "price": 14396.0,
+      "price": 13964.12,
       "stock_etm": 0,
       "stock_vendor": 8,
       "stock_all": [
@@ -75996,7 +75996,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -431.88,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -77553,7 +77553,7 @@
       "vendor_code": "ПР200-24.1.0.0",
       "name": "Программируемое реле ПР200-24.1.0.0",
       "product_type": "Programmable relay",
-      "price": 12614.8,
+      "price": 12236.36,
       "stock_etm": 0,
       "stock_vendor": 4,
       "stock_all": [
@@ -78070,7 +78070,7 @@
       "vendor_code": "МВ110-224.2А",
       "name": "Модуль аналогового ввода МВ110-224.2А с универсальными входами (с интерфейсом RS-485)",
       "product_type": "I/O module",
-      "price": 12558.0,
+      "price": 12181.26,
       "stock_etm": 0,
       "stock_vendor": 4,
       "stock_all": [
@@ -78080,7 +78080,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -376.74,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -78507,7 +78507,7 @@
       "vendor_code": "ПЛК110-220.60.К-М",
       "name": "Контроллер логический программируемый ПЛК110-220.60.К-М [М02]",
       "product_type": "PLC",
-      "price": 59353.01,
+      "price": 57572.41,
       "stock_etm": 0,
       "stock_vendor": 3,
       "stock_all": [
@@ -78517,7 +78517,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1780.6,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -79096,7 +79096,7 @@
       "vendor_code": "МУ210-403",
       "name": "Модуль дискретного вывода МУ210-403",
       "product_type": "I/O module",
-      "price": 29463.0,
+      "price": 28579.11,
       "stock_etm": 0,
       "stock_vendor": 2,
       "stock_all": [
@@ -79106,7 +79106,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -883.89,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -79605,7 +79605,7 @@
       "vendor_code": "СУНА-121.24.06.00",
       "name": "Контроллер управления насосами СУНА-121.24.06.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 2,
       "stock_all": [
@@ -79615,7 +79615,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -80162,7 +80162,7 @@
       "vendor_code": "ПРМ-220.4",
       "name": "Модуль расширения дискретного ввода ПРМ-220.4",
       "product_type": "I/O module",
-      "price": 7564.0,
+      "price": 7337.08,
       "stock_etm": 0,
       "stock_vendor": 2,
       "stock_all": [
@@ -80172,7 +80172,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -226.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -80655,7 +80655,7 @@
       "vendor_code": "СУНА-121.220.05.00",
       "name": "Контроллер для групп насосов СУНА-121.220.05.00 с поддержкой датчиков 4…20 мА и RS-485",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 2,
       "stock_all": [
@@ -80665,7 +80665,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -80988,7 +80988,7 @@
       "vendor_code": "ПРМ-220.2",
       "name": "Модуль расширения входов/выходов ПРМ-220.2",
       "product_type": "I/O module",
-      "price": 9028.0,
+      "price": 8757.16,
       "stock_etm": 0,
       "stock_vendor": 2,
       "stock_all": [
@@ -80998,7 +80998,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -270.84,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -82976,7 +82976,7 @@
       "vendor_code": "ПЛК210-14-CS",
       "name": "Контроллер ПЛК210-14-CS для средних и распределенных систем автоматизации",
       "product_type": "Other controller",
-      "price": 77531.01,
+      "price": 75205.07,
       "stock_etm": 0,
       "stock_vendor": 1,
       "stock_all": [
@@ -82986,7 +82986,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -2325.94,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -83341,7 +83341,7 @@
       "vendor_code": "ПР225-24.1210.02.2.0",
       "name": "Устройство управляющее ПР225-24.1210.02.2.0 многофункциональное",
       "product_type": "Other",
-      "price": 26644.8,
+      "price": 25845.46,
       "stock_etm": 0,
       "stock_vendor": 1,
       "stock_all": [
@@ -83351,7 +83351,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -799.34,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -83762,7 +83762,7 @@
       "vendor_code": "ПР200-24.4.1.0",
       "name": "Программируемое реле ПР200-24.4.1.0",
       "product_type": "Programmable relay",
-      "price": 16036.9,
+      "price": 15555.79,
       "stock_etm": 0,
       "stock_vendor": 1,
       "stock_all": [
@@ -84295,7 +84295,7 @@
       "vendor_code": "СУНА-121.220.04.00",
       "name": "Контроллер управления насосами СУНА-121.220.04.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 1,
       "stock_all": [
@@ -84708,7 +84708,7 @@
       "vendor_code": "МВ110-224.8ДФ",
       "name": "Модуль дискретного ввода МВ110-224.8ДФ",
       "product_type": "I/O module",
-      "price": 11102.0,
+      "price": 10768.94,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -85223,7 +85223,7 @@
       "vendor_code": "ПРМ-24.6",
       "name": "ПРМ-24.6 Модуль расширения, 24VDC, 16xDI(24)/12xDO)",
       "product_type": "Other module",
-      "price": 12200.0,
+      "price": 11834.0,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -85231,7 +85231,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -366,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -85666,7 +85666,7 @@
       "vendor_code": "МВ110-224.16Д",
       "name": "Модуль дискретного ввода МВ110-224.16Д (с интерфейсом RS-485)",
       "product_type": "I/O module",
-      "price": 10614.0,
+      "price": 10295.58,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -85674,7 +85674,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -318.42,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -86237,7 +86237,7 @@
       "vendor_code": "МК210-311",
       "name": "Модуль дискретного ввода-вывода МК210-311",
       "product_type": "I/O module",
-      "price": 16043.0,
+      "price": 15561.71,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -86245,7 +86245,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -481.29,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -86560,7 +86560,7 @@
       "vendor_code": "ПР103-230.1610.01.2.0",
       "name": "Программируемое реле с Ethernet ПР103-230.1610.01.2.0",
       "product_type": "Programmable relay",
-      "price": 18037.7,
+      "price": 17496.57,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -86568,7 +86568,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -541.13,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -87035,7 +87035,7 @@
       "vendor_code": "ПР225-24.1208.01.1.0",
       "name": "Программируемое реле в щитовом исполнении с графическим дисплеем и Ethernet ПР225-24.1208.01.1.0",
       "product_type": "Programmable relay",
-      "price": 18300.0,
+      "price": 17751.0,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -87043,7 +87043,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -549,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -87470,7 +87470,7 @@
       "vendor_code": "ПРМ-24.1",
       "name": "Модуль расширения входов/выходов ПРМ-24.1",
       "product_type": "I/O module",
-      "price": 7564.0,
+      "price": 7337.08,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -87478,7 +87478,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -226.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -87969,7 +87969,7 @@
       "vendor_code": "ПРМ-24.3",
       "name": "Модуль расширения входов/выходов ПРМ-24.3",
       "product_type": "I/O module",
-      "price": 12688.0,
+      "price": 12307.36,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -88468,7 +88468,7 @@
       "vendor_code": "МВ110-224.1ТД",
       "name": "Модуль аналогового ввода МВ110-224.1ТД",
       "product_type": "I/O module",
-      "price": 14152.0,
+      "price": 13727.44,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -88879,7 +88879,7 @@
       "vendor_code": "АС3-М-024",
       "name": "Преобразователь интерфейсов АС3-М-024",
       "product_type": "Other",
-      "price": 6840.0,
+      "price": 6634.8,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -88887,7 +88887,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -205.2,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -89274,7 +89274,7 @@
       "vendor_code": "МУ210-502",
       "name": "Модуль аналогового вывода МУ210-502",
       "product_type": "I/O module",
-      "price": 28365.0,
+      "price": 27514.05,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -89282,7 +89282,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -850.95,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -89861,7 +89861,7 @@
       "vendor_code": "ПРМ-220.6",
       "name": "Модуль расширения входов/выходов ПРМ-220.6",
       "product_type": "I/O module",
-      "price": 12200.0,
+      "price": 11834.0,
       "stock_etm": 1,
       "stock_vendor": 0,
       "stock_all": [
@@ -89871,7 +89871,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -366,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -90306,7 +90306,7 @@
       "vendor_code": "СУНА-121.220.01.00",
       "name": "Контроллер для групп насосов СУНА-121.220.01.00 с поддержкой датчиков 4…20 мА и RS-485",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -90757,7 +90757,7 @@
       "vendor_code": "МСД-200",
       "name": "Преобразователь измерительный регистрирующий МСД-200",
       "product_type": "Other",
-      "price": 14945.0,
+      "price": 14496.65,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -90765,7 +90765,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -448.35,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -93663,7 +93663,7 @@
       "vendor_code": "ПР200-220.4.2.0",
       "name": "Программируемое реле ПР200-220.4.2.0",
       "product_type": "Programmable relay",
-      "price": 18049.9,
+      "price": 17508.4,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -93671,7 +93671,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -541.5,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -94074,7 +94074,7 @@
       "vendor_code": "ПЛК110-220.60.Р-М",
       "name": "Контроллер логический программируемый ПЛК110-220.60.Р-М [М02]",
       "product_type": "PLC",
-      "price": 59353.01,
+      "price": 57572.41,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -94082,7 +94082,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1780.6,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -94485,7 +94485,7 @@
       "vendor_code": "АС4",
       "name": "Преобразователь интерфейсов RS-485 <-> USB АС4 c гальванической изоляцией",
       "product_type": "Other",
-      "price": 6840.0,
+      "price": 6634.8,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -94493,7 +94493,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -205.2,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -94920,7 +94920,7 @@
       "vendor_code": "СУНА-121.220.07.00",
       "name": "Контроллер для групп насосов СУНА-121.220.07.00 с поддержкой датчиков 4…20 мА и RS-485",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -94928,7 +94928,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -95291,7 +95291,7 @@
       "vendor_code": "ПЛК110-220.30.Р-М",
       "name": "Контроллер логический программируемый ПЛК110-220.30.Р-М [М02]",
       "product_type": "PLC",
-      "price": 48251.01,
+      "price": 46803.47,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -95299,7 +95299,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1447.54,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -95646,7 +95646,7 @@
       "vendor_code": "СУНА-121.220.06.00",
       "name": "Контроллер управления насосами СУНА-121.220.06.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -96081,7 +96081,7 @@
       "vendor_code": "УЗД1-RS.ETH",
       "name": "Устройство защиты двигателя УЗД1-RS.ETH",
       "product_type": "Other",
-      "price": 15250.0,
+      "price": 14792.5,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -96089,7 +96089,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -457.5,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -96612,7 +96612,7 @@
       "vendor_code": "МУ110-224.8И",
       "name": "Модуль аналогового вывода МУ110-224.8И",
       "product_type": "I/O module",
-      "price": 20313.0,
+      "price": 19703.61,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -96620,7 +96620,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -609.39,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -98416,7 +98416,7 @@
       "vendor_code": "КосМастер-230.02",
       "name": "Блок для управления установками обратного осмоса КосМастер-230.02",
       "product_type": "Other",
-      "price": 28975.0,
+      "price": 28105.75,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -98424,7 +98424,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -869.25,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -98843,7 +98843,7 @@
       "vendor_code": "ПЛК200-03-CS",
       "name": "Контроллер логический программируемый ПЛК200-03-CS",
       "product_type": "PLC",
-      "price": 49654.01,
+      "price": 48164.38,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -98851,7 +98851,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1489.63,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -99302,7 +99302,7 @@
       "vendor_code": "МКОН-24.WiFi",
       "name": "Шлюз сетевой МКОН-24.WiFi",
       "product_type": "Communication module",
-      "price": 14152.0,
+      "price": 13727.44,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -100599,7 +100599,7 @@
       "vendor_code": "АС4-М",
       "name": "Преобразователь Интерфейсов АС4-М",
       "product_type": "Other",
-      "price": 6840.0,
+      "price": 6634.8,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -100607,7 +100607,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -205.2,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -101405,7 +101405,7 @@
       "vendor_code": "КосМастер-24.03",
       "name": "Блок для управления установками обратного осмоса КосМастер-24.03",
       "product_type": "Other",
-      "price": 31110.01,
+      "price": 30176.7,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -101413,7 +101413,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -933.31,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -103057,7 +103057,7 @@
       "vendor_code": "МУ110-224.8К",
       "name": "Модуль дискретного вывода МУ110-224.8К",
       "product_type": "I/O module",
-      "price": 10919.0,
+      "price": 10591.43,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -103065,7 +103065,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -327.57,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -103540,7 +103540,7 @@
       "vendor_code": "ПЛК210-11-PL-BASE-R",
       "name": "Контроллер программируемый ПЛК210-11-PL-BASE-R",
       "product_type": "PLC",
-      "price": 115425.02,
+      "price": 111962.25,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -103548,7 +103548,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -3462.77,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -104015,7 +104015,7 @@
       "vendor_code": "ПЛК210-03-CS",
       "name": "Контроллер ПЛК210-03-CS для средних и распределенных систем автоматизации",
       "product_type": "Other controller",
-      "price": 77544.02,
+      "price": 75217.68,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -104023,7 +104023,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -2326.34,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -104490,7 +104490,7 @@
       "vendor_code": "СУНА-121.24.01.00",
       "name": "Контроллер управления насосами СУНА-121.24.01.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -104498,7 +104498,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -104981,7 +104981,7 @@
       "vendor_code": "КосМастер-24.00",
       "name": "Блок для управления установками обратного осмоса КосМастер-24.00",
       "product_type": "Other",
-      "price": 24705.0,
+      "price": 23963.85,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -104989,7 +104989,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -741.15,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -105440,7 +105440,7 @@
       "vendor_code": "КосМастер-230.00",
       "name": "Блок для управления установками обратного осмоса КосМастер-230.00",
       "product_type": "Other",
-      "price": 24705.0,
+      "price": 23963.85,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -105448,7 +105448,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -741.15,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -105891,7 +105891,7 @@
       "vendor_code": "КосМастер-230.01",
       "name": "Блок для управления установками обратного осмоса КосМастер-230.01",
       "product_type": "Other",
-      "price": 26840.0,
+      "price": 26034.8,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -105899,7 +105899,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -805.2,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -107479,7 +107479,7 @@
       "vendor_code": "СУНА-121.24.07.00",
       "name": "Контроллер управления насосами СУНА-121.24.07.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -107487,7 +107487,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -108269,7 +108269,7 @@
       "vendor_code": "ПР200-24.3.2.0",
       "name": "Программируемое реле ПР200-24.3.2.0",
       "product_type": "Programmable relay",
-      "price": 17043.4,
+      "price": 16532.1,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -108277,7 +108277,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -511.3,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -108848,7 +108848,7 @@
       "vendor_code": "МУ110-224.16Р",
       "name": "Модули дискретного вывода МУ110-224.16Р с интерфейсом RS-485",
       "product_type": "Other",
-      "price": 16836.0,
+      "price": 16330.92,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -108856,7 +108856,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -505.08,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -109299,7 +109299,7 @@
       "vendor_code": "РД10-01",
       "name": "Делитель резистивный РД10-01",
       "product_type": "Other",
-      "price": 1112.64,
+      "price": 1079.26,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -109307,7 +109307,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -33.38,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -109748,9 +109748,9 @@
       "etm_code": "5665528",
       "brand": "ОВЕН",
       "vendor_code": "Кабель КС16",
-      "name": "Кабель КС16 0(0) Код товара: ETM5665528 Артикул: Кабель КС16 ОВЕН Упаковка: шт 1 281.00 ₽/шт шт ​ В корзину На заказ",
+      "name": "Кабель КС16 0(0) Код товара: ETM5665528 Артикул: Кабель КС16 ОВЕН Упаковка: шт 1 242.57 ₽/шт шт ​ В корзину На заказ",
       "product_type": "Other",
-      "price": 1281.0,
+      "price": 1242.57,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -109758,7 +109758,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -38.43,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -110185,7 +110185,7 @@
       "vendor_code": "ПЛК110-24.60.Р-L",
       "name": "Контроллер программируемый логический ПЛК110-24.60.Р-L",
       "product_type": "PLC",
-      "price": 55083.01,
+      "price": 53430.51,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -110193,7 +110193,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1652.5,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -110660,7 +110660,7 @@
       "vendor_code": "МВ110-220.32ДН",
       "name": "Модуль дискретного ввода МВ110-220.32ДН",
       "product_type": "I/O module",
-      "price": 17446.0,
+      "price": 16922.62,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -110668,7 +110668,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -523.38,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -112157,7 +112157,7 @@
       "vendor_code": "МВ110-220.8АС",
       "name": "Модуль аналогового ввода МВ110-220.8АС",
       "product_type": "I/O module",
-      "price": 19044.0,
+      "price": 18472.68,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -112165,7 +112165,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -571.32,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -113035,7 +113035,7 @@
       "vendor_code": "КосМастер-24.02",
       "name": "Блок для управления установками обратного осмоса КосМастер-24.02",
       "product_type": "Other",
-      "price": 28975.0,
+      "price": 28105.75,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -113043,7 +113043,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -869.25,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -113478,7 +113478,7 @@
       "vendor_code": "ПР225-230.1210.02.1.0",
       "name": "Устройство управляющее ПР225-230.1210.02.1.0 многофункциональное",
       "product_type": "Other",
-      "price": 24936.8,
+      "price": 24188.7,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -113486,7 +113486,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -748.1,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -113953,7 +113953,7 @@
       "vendor_code": "МУ110-224.8Р",
       "name": "Модуль дискретного вывода МУ110-224.8Р",
       "product_type": "I/O module",
-      "price": 10919.0,
+      "price": 10591.43,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -113961,7 +113961,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -327.57,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -114388,7 +114388,7 @@
       "vendor_code": "ПРМ-24.4",
       "name": "ПРМ-24.4 Модуль расширения, 24VDC, 16xDI(24)",
       "product_type": "Other module",
-      "price": 7564.0,
+      "price": 7337.08,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -114396,7 +114396,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -226.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -116101,7 +116101,7 @@
       "vendor_code": "СУНА-121.220.03.00",
       "name": "Контроллер управления насосами СУНА-121.220.03.00",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -116109,7 +116109,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -116704,7 +116704,7 @@
       "vendor_code": "МУ210-412",
       "name": "Модуль дискретного вывода МУ210-412",
       "product_type": "I/O module",
-      "price": 23714.99,
+      "price": 23003.54,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -116712,7 +116712,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -711.45,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -117195,7 +117195,7 @@
       "vendor_code": "МК110-224.8ДН.4Р",
       "name": "Модуль МК110-224.8ДН.4Р",
       "product_type": "Other module",
-      "price": 12993.0,
+      "price": 12603.21,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -117203,7 +117203,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -389.79,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -117534,7 +117534,7 @@
       "vendor_code": "ПР225-230.1210.02.2.0",
       "name": "Устройство управляющее ПР225-230.1210.02.2.0 многофункциональное",
       "product_type": "Other",
-      "price": 26644.8,
+      "price": 25845.46,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -117542,7 +117542,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -799.34,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -117908,7 +117908,7 @@
       "vendor_code": "ПЛК110-24.30.Р-М",
       "name": "Контроллер логический программируемый ПЛК110-24.30.Р-М [М02]",
       "product_type": "PLC",
-      "price": 48251.01,
+      "price": 46803.47,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -117916,7 +117916,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1447.54,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -118455,7 +118455,7 @@
       "vendor_code": "ПЛК210-01-CS",
       "name": "Контроллер ПЛК210-01-CS для средних и распределенных систем автоматизации",
       "product_type": "Other controller",
-      "price": 77544.02,
+      "price": 75217.68,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -118463,7 +118463,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -2326.34,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -119066,7 +119066,7 @@
       "vendor_code": "МЭ110-220.3М",
       "name": "Модуль электроизмерительный МЭ110-220.3М",
       "product_type": "Other module",
-      "price": 20313.0,
+      "price": 19703.61,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -119074,7 +119074,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -609.39,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -119709,7 +119709,7 @@
       "vendor_code": "ПР225-24.1210.02.1.0",
       "name": "Устройство управляющее ПР225-24.1210.02.1.0 многофункциональное",
       "product_type": "Other",
-      "price": 24936.8,
+      "price": 24188.7,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -119717,7 +119717,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -748.1,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -120264,7 +120264,7 @@
       "vendor_code": "ПЛК110-220.60.К-L",
       "name": "Контроллер логический программируемый ПЛК110-220.60.К-L [М02]",
       "product_type": "PLC",
-      "price": 55083.01,
+      "price": 53430.51,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -120272,7 +120272,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -1652.5,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -120811,7 +120811,7 @@
       "vendor_code": "МК210-302",
       "name": "Модуль дискретного ввода-вывода МК210-302",
       "product_type": "I/O module",
-      "price": 15433.0,
+      "price": 14970.01,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -120819,7 +120819,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -462.99,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -121270,7 +121270,7 @@
       "vendor_code": "СУНА-121.24.04.00",
       "name": "Контроллер для групп насосов СУНА-121.24.04.00 с поддержкой датчиков 4…20 мА и RS-485",
       "product_type": "Other controller",
-      "price": 16463.9,
+      "price": 15969.98,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -121278,7 +121278,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -493.92,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -122092,7 +122092,7 @@
       "vendor_code": "ПЛК210-04-CS",
       "name": "Контроллер ПЛК210-04-CS для средних и распределенных систем автоматизации",
       "product_type": "Other controller",
-      "price": 91512.01,
+      "price": 88766.64,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -122100,7 +122100,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -2745.37,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -122615,7 +122615,7 @@
       "vendor_code": "ПЛК210-02-CS",
       "name": "Контроллер ПЛК210-02-CS для средних и распределенных систем автоматизации",
       "product_type": "Other controller",
-      "price": 77544.02,
+      "price": 75217.68,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -122623,7 +122623,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0.0,
+      "price_diff": -2326.34,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -123186,7 +123186,7 @@
       "vendor_code": "МВ110-224.4ТД",
       "name": "Модуль аналогового ввода МВ110-224.4ТД",
       "product_type": "I/O module",
-      "price": 24766.0,
+      "price": 24023.02,
       "stock_etm": 0,
       "stock_vendor": 0,
       "stock_all": [],
@@ -123194,7 +123194,7 @@
       "sources": [
         "ОВЕН: ПЛК и модули МВ/МУ"
       ],
-      "price_diff": 0,
+      "price_diff": -742.98,
       "stock_etm_diff": 0,
       "stock_vendor_diff": 0,
       "is_new": false,
@@ -124962,10 +124962,10 @@
       "name": "ПЛК 410 Модуль входов выходов 4 DI 4 RO 220В AC",
       "product_type": "I/O module",
       "price": 6159.48,
-      "stock_etm": 1,
+      "stock_etm": 3,
       "stock_vendor": 259,
       "stock_all": [
-        1,
+        3,
         259
       ],
       "url": "https://www.etm.ru/cat/nn/3608545",
@@ -124973,19 +124973,19 @@
         "ONI: ПЛК-410 и модули"
       ],
       "price_diff": 0.0,
-      "stock_etm_diff": -4,
+      "stock_etm_diff": -2,
       "stock_vendor_diff": 0,
       "is_new": false,
       "sales": {
-        "etm_1d": 4,
+        "etm_1d": 2,
         "vendor_1d": 0,
-        "etm_7d": 4,
+        "etm_7d": 2,
         "vendor_7d": 1,
-        "etm_30d": 9,
+        "etm_30d": 7,
         "vendor_30d": 33,
-        "etm_90d": 14,
+        "etm_90d": 12,
         "vendor_90d": 74,
-        "etm_180d": 14,
+        "etm_180d": 12,
         "vendor_180d": 80
       },
       "sales_history": [
@@ -125593,7 +125593,7 @@
           "start_date": "2026-12-28",
           "end_date": "2026-12-29",
           "interval_days": 1,
-          "etm": 4,
+          "etm": 2,
           "vendor": 0,
           "method": "stock_depletion_estimate"
         }
@@ -206578,411 +206578,6 @@
       ]
     },
     {
-      "category": "EKF: ПЛК PRO-Logic",
-      "category_brand_hint": "EKF",
-      "etm_code": "7784276",
-      "brand": "EKF",
-      "vendor_code": "REMF-A-4AI",
-      "name": "Модуль аналогового ввода REMF 4 PRO-Logic",
-      "product_type": "I/O module",
-      "price": 8434.32,
-      "stock_etm": 1,
-      "stock_vendor": 0,
-      "stock_all": [
-        1
-      ],
-      "url": "https://www.etm.ru/cat/nn/7784276",
-      "sources": [
-        "EKF: ПЛК PRO-Logic"
-      ],
-      "price_diff": 0.0,
-      "stock_etm_diff": 0,
-      "stock_vendor_diff": 0,
-      "is_new": true,
-      "sales": {
-        "etm_1d": 0,
-        "vendor_1d": 0,
-        "etm_7d": 0,
-        "vendor_7d": 0,
-        "etm_30d": 0,
-        "vendor_30d": 0,
-        "etm_90d": 0,
-        "vendor_90d": 0,
-        "etm_180d": 0,
-        "vendor_180d": 0
-      },
-      "sales_history": [
-        {
-          "start_date": "2026-09-16",
-          "end_date": "2026-09-17",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-17",
-          "end_date": "2026-09-18",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-18",
-          "end_date": "2026-09-19",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-19",
-          "end_date": "2026-09-20",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-20",
-          "end_date": "2026-09-21",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-21",
-          "end_date": "2026-09-22",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-22",
-          "end_date": "2026-09-23",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-23",
-          "end_date": "2026-09-24",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-24",
-          "end_date": "2026-09-25",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-25",
-          "end_date": "2026-09-26",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-26",
-          "end_date": "2026-09-27",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-27",
-          "end_date": "2026-09-28",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-28",
-          "end_date": "2026-09-29",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-29",
-          "end_date": "2026-09-30",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-09-30",
-          "end_date": "2026-10-01",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-01",
-          "end_date": "2026-10-02",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-02",
-          "end_date": "2026-10-04",
-          "interval_days": 2,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-04",
-          "end_date": "2026-10-05",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-05",
-          "end_date": "2026-10-06",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-06",
-          "end_date": "2026-10-07",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-07",
-          "end_date": "2026-10-09",
-          "interval_days": 2,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-09",
-          "end_date": "2026-10-11",
-          "interval_days": 2,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-11",
-          "end_date": "2026-10-12",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-12",
-          "end_date": "2026-10-13",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-13",
-          "end_date": "2026-10-14",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-14",
-          "end_date": "2026-10-15",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-15",
-          "end_date": "2026-10-16",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-16",
-          "end_date": "2026-10-19",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-19",
-          "end_date": "2026-10-20",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-20",
-          "end_date": "2026-10-21",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-21",
-          "end_date": "2026-10-22",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-22",
-          "end_date": "2026-10-23",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-23",
-          "end_date": "2026-10-26",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-26",
-          "end_date": "2026-10-27",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-27",
-          "end_date": "2026-10-28",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-28",
-          "end_date": "2026-10-29",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-29",
-          "end_date": "2026-10-30",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-10-30",
-          "end_date": "2026-11-02",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-02",
-          "end_date": "2026-11-03",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-03",
-          "end_date": "2026-11-05",
-          "interval_days": 2,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-05",
-          "end_date": "2026-11-06",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-06",
-          "end_date": "2026-11-09",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-09",
-          "end_date": "2026-11-10",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-10",
-          "end_date": "2026-11-13",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-13",
-          "end_date": "2026-11-16",
-          "interval_days": 3,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        },
-        {
-          "start_date": "2026-11-16",
-          "end_date": "2026-11-17",
-          "interval_days": 1,
-          "etm": 0,
-          "vendor": 0,
-          "method": "stock_depletion_estimate"
-        }
-      ]
-    },
-    {
       "category": "DKC: C1000",
       "category_brand_hint": "DKC",
       "etm_code": "1836883",
@@ -231037,7 +230632,7 @@
     "snapshot_quality": {
       "baseline_items_median": 617,
       "minimum_items": 432,
-      "current_items": 488,
+      "current_items": 487,
       "current_snapshot_saved": true,
       "current_date": "2026-12-29",
       "previous_valid_snapshot": "2026-12-28",
