@@ -7,6 +7,10 @@ on:
     - cron: '0 3 * * 1-5'
   workflow_dispatch:
 
+concurrency:
+  group: etm-main-write
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: self-hosted
@@ -38,11 +42,16 @@ jobs:
           git add data.json errors.json index.html history/
           git commit -m "Auto-update ETM data with history" || echo No changes to commit
 
-          for /l %%i in (1, 1, 3) do (
+          for /l %%i in (1, 1, 5) do (
+            git pull --rebase origin main
+            if errorlevel 1 (
+              echo Не удалось выполнить git pull --rebase
+              exit /b 1
+            )
             git push origin main && goto :push_success
             echo Попытка push не удалась, повтор через 5 секунд...
-            timeout /t 5 /nobreak >nul
+            ping -n 6 127.0.0.1 >nul
           )
-          exit 1
+          exit /b 1
           :push_success
           echo Данные успешно отправлены на GitHub!
